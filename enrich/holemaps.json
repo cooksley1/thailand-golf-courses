@@ -1,0 +1,884 @@
+{
+ "1": {
+  "holeMapUrl": "https://www.krungthepkreetha.co.th/layout",
+  "source": "Hole map: Official website layout page (HEAD 200, soft-404 control passed)"
+ },
+ "3": {
+  "holeMapUrl": "https://thegrint.com/golf-courses/rest-of-world/thailand/unico-grande-golf-course/unico-grande-golf-course",
+  "source": "Hole map: TheGrint GPS/scorecard page"
+ },
+ "4": {
+  "holeMapUrl": "https://muangkaewgolf.com/hole-by-hole2/",
+  "source": "Hole map: Official website hole-by-hole page (HEAD 200, soft-404 control passed)"
+ },
+ "6": {
+  "holeMapUrl": "https://thegrint.com/golf-courses/rest-of-world/thailand/navatanee-golf-course/navatanee-golf-course",
+  "source": "Hole map: TheGrint GPS/scorecard page"
+ },
+ "9": {
+  "holeMapUrl": "https://www.hole19golf.com/courses/thana-city-country-club",
+  "source": "Hole map: Hole19 mapped course page with scorecard"
+ },
+ "10": {
+  "holeMapUrl": "https://thegrint.com/golf-courses/rest-of-world/thailand/the-royal-golf-and-country-club/the-royal-golf-and-country-club",
+  "source": "Hole map: TheGrint GPS/scorecard page"
+ },
+ "11": {
+  "holeMapUrl": "https://thegrint.com/golf-courses/rest-of-world/thailand/flora-ville-golf-and-country-club/flora-ville-golf-and-country-club",
+  "source": "Hole map: TheGrint GPS/scorecard page"
+ },
+ "12": {
+  "holeMapUrl": "https://thegrint.com/golf-courses/rest-of-world/thailand/nikanti-golf-club/nikanti-golf-club",
+  "source": "Hole map: TheGrint GPS/scorecard page"
+ },
+ "13": {
+  "holeMapUrl": "https://www.golfcore.org/courses/royal-thai-army-sports-center-ramindra/",
+  "source": "Hole map: GolfCore course page"
+ },
+ "14": {
+  "holeMapUrl": "https://www.hole19golf.com/courses/rajpruek-club",
+  "source": "Hole map: Hole19 mapped course page with scorecard"
+ },
+ "15": {
+  "holeMapUrl": "https://www.hole19golf.com/courses/sampran-golf-club",
+  "source": "Hole map: Hole19 mapped course page with scorecard"
+ },
+ "17": {
+  "holeMapUrl": "https://thegrint.com/golf-courses/rest-of-world/thailand/ait-golf-club/ait-golf-club",
+  "source": "Hole map: TheGrint GPS/scorecard page"
+ },
+ "18": {
+  "holeMapUrl": "http://ridgolfcourse.com/golf-course-layout",
+  "layoutNote": "Narrow fairways and elevated greens; accuracy matters more than distance.",
+  "source": "Hole map: Official website golf-course-layout page (HEAD 200, soft-404 control passed); Layout note: https://opengolfevents.com/course/irrigation-golf-course"
+ },
+ "19": {
+  "holeMapUrl": "https://thegrint.com/golf-courses/rest-of-world/thailand/the-legacy-golf-club/the-legacy-golf-club",
+  "source": "Hole map: TheGrint GPS/scorecard page"
+ },
+ "22": {
+  "holeMapUrl": "https://thegrint.com/golf-courses/rest-of-world/thailand/suwan-golf-and-country-club/suwan-golf-and-country-club",
+  "source": "Hole map: TheGrint GPS/scorecard page"
+ },
+ "24": {
+  "holeMapUrl": "https://thegrint.com/golf-courses/rest-of-world/thailand/thai-country-club/thai-country-club",
+  "source": "Hole map: TheGrint GPS/scorecard page"
+ },
+ "25": {
+  "holeMapUrl": "https://thegrint.com/golf-courses/rest-of-world/thailand/royal-lakeside-golf-club/royal-lakeside-golf-club",
+  "source": "Hole map: TheGrint GPS/scorecard page"
+ },
+ "26": {
+  "holeMapUrl": "https://www.hole19golf.com/courses/royal-bang-pa-in-golf-club",
+  "source": "Hole map: Hole19 mapped course page with scorecard"
+ },
+ "29": {
+  "holeMapUrl": "https://thegrint.com/golf-courses/rest-of-world/thailand/bangpakong-golf-club/bangpakong-golf-club",
+  "source": "Hole map: TheGrint GPS/scorecard page"
+ },
+ "30": {
+  "holeMapUrl": "https://thegrint.com/golf-courses/rest-of-world/thailand/alpine-golf-club/alpine-golf-club",
+  "source": "Hole map: TheGrint GPS/scorecard page"
+ },
+ "33": {
+  "holeMapUrl": "https://thegrint.com/golf-courses/rest-of-world/thailand/amata-spring-country-club/amata-spring-country-club",
+  "source": "Hole map: TheGrint GPS/scorecard page"
+ },
+ "34": {
+  "holeMapUrl": "https://thegrint.com/golf-courses/rest-of-world/thailand/muang-ake-golf-club/muang-ake-golf-club",
+  "source": "Hole map: TheGrint GPS/scorecard page"
+ },
+ "35": {
+  "holeMapUrl": "https://www.golfpass.com/travel-advisor/courses/37868-burapha-golf-club-east-course/scorecard-and-layout",
+  "layoutNote": "36 holes in four nine-hole loops, A and B forming the East Course and C and D the West Course; mixed routings are common.",
+  "source": "Hole map: GolfPass scorecard-and-layout page (East Course) East Course page; West Course C and D nines hole-by-hole page also verified: https://www.kimigolf.com/en/thailand/burapha/cd; Layout note: https://www.kimigolf.com/en/thailand/burapha/cd and https://www.golfpass.com/travel-advisor/courses/37868-burapha-golf-club-east-course/scorecard-and-layout"
+ },
+ "36": {
+  "holeMapUrl": "https://www.hole19golf.com/courses/thanya-golf-club",
+  "source": "Hole map: Hole19 mapped course page with scorecard"
+ },
+ "39": {
+  "holeMapUrl": "https://thegrint.com/golf-courses/rest-of-world/thailand/khao-kheow-country-club/khao-kheow-country-club",
+  "source": "Hole map: TheGrint GPS/scorecard page"
+ },
+ "40": {
+  "holeMapUrl": "https://thegrint.com/golf-courses/rest-of-world/thailand/uniland-golf-and-country-club/a-b",
+  "layoutNote": "27 holes in three nines, A, B and C, on mostly flat terrain with gentle mounding and numerous water hazards; water is in play on every hole of Course B.",
+  "source": "Hole map: TheGrint GPS and scorecard page (combination routing); Layout note: https://www.golfbangkok.com/bangkok-golf-courses/uniland-golf-country-club"
+ },
+ "41": {
+  "holeMapUrl": "https://thegrint.com/golf-courses/rest-of-world/thailand/dynasty-golf-and-country-club/dynasty-golf-and-country-club",
+  "source": "Hole map: TheGrint GPS/scorecard page"
+ },
+ "42": {
+  "holeMapUrl": "https://www.hole19golf.com/courses/siam-country-club-rolling-hills",
+  "source": "Hole map: Hole19 mapped course page with scorecard"
+ },
+ "43": {
+  "holeMapUrl": "http://www.royalgemsgolf.com/golf-course-layouts/",
+  "source": "Hole map: Official website golf-course-layouts page (HEAD 200, soft-404 control passed)"
+ },
+ "44": {
+  "holeMapUrl": "https://www.golfcore.org/courses/siam-country-club-old-course/",
+  "source": "Hole map: GolfCore course page"
+ },
+ "45": {
+  "holeMapUrl": "https://www.golfcore.org/courses/esc-golf-driving-rang/",
+  "source": "Hole map: GolfCore course page"
+ },
+ "46": {
+  "holeMapUrl": "https://www.hole19golf.com/courses/laem-chabang-international-country-club",
+  "source": "Hole map: Hole19 mapped course page with scorecard"
+ },
+ "47": {
+  "holeMapUrl": "https://thegrint.com/golf-courses/rest-of-world/thailand/mountain-shadow-golf-club/mountain-shadow-golf-club",
+  "source": "Hole map: TheGrint GPS and scorecard page"
+ },
+ "49": {
+  "holeMapUrl": "https://www.hole19golf.com/courses/siam-country-club-waterside",
+  "source": "Hole map: Hole19 mapped course page with scorecard"
+ },
+ "50": {
+  "holeMapUrl": "https://www.golfcore.org/courses/best-ocean-airpark-golf/",
+  "source": "Hole map: GolfCore course page"
+ },
+ "51": {
+  "holeMapUrl": "https://thegrint.com/golf-courses/rest-of-world/thailand/crystal-bay-golf-club/a-b",
+  "layoutNote": "27 holes in three par-36 nines, A, B and C, any two forming a par-72 round; parkland and links-style mix with water bordering or blocking approaches and two island greens.",
+  "source": "Hole map: TheGrint GPS and scorecard page (combination routing); Layout note: https://www.golfsavers.com/thailand/pattaya-golf-courses/crystal-bay-golf-club"
+ },
+ "52": {
+  "holeMapUrl": "https://www.hole19golf.com/courses/siam-country-club-plantation",
+  "scorecard": "27 holes, three par-36 nines (Sugar Cane, Tapioca, Pineapple), any two = par 72. Per nine (GolfDigg tee tables): Black Sugar Cane 3671, Tapioca 3766, Pineapple 3652 yd; Blue 3361/3484/3381; White 2984/3120/3015; Red 2510/2616/2536. Yellow listed 2736 yd for Sugar Cane, other nines in 2736-2873 yd range (GoGolfNow). Black rating/slope by pairing: Sugar-Tapioca 76.3/143, Tapioca-Pineapple 76.1/142, Pineapple-Sugar 75.8/144.",
+  "layoutNote": "Three 9-hole loops named Sugar Cane, Tapioca and Pineapple on a former pineapple plantation; a round pairs any two nines (GoGolfNow/GolfDigg).",
+  "source": "Hole map: Hole19 mapped course page with scorecard; Scorecard/layout research: https://golfdigg.com/en/courses/siam-country-club-plantation and https://gogolfnow.com/thailand-golf/pattaya-golf/siam-country-club-plantation/"
+ },
+ "53": {
+  "holeMapUrl": "https://thegrint.com/golf-courses/rest-of-world/thailand/ayutthaya-golf-club/ayutthaya-golf-club",
+  "source": "Hole map: TheGrint GPS/scorecard page"
+ },
+ "54": {
+  "holeMapUrl": "https://thegrint.com/golf-courses/rest-of-world/thailand/watermill-golf-club-and-resort/watermill-golf-club-and-resort",
+  "layoutNote": "Water is the outstanding feature, including the par-3 11th island green.",
+  "source": "Hole map: TheGrint GPS and scorecard page (Watermill Golf Club and Resort); Layout note: https://birdie.in.th/en/golf-courses/thailand/nakhon-nayok/ongkharak/watermill-golf-"
+ },
+ "55": {
+  "holeMapUrl": "https://thegrint.com/golf-courses/rest-of-world/thailand/bangpra-golf-club/bangpra-golf-club",
+  "source": "Hole map: TheGrint GPS and scorecard page"
+ },
+ "56": {
+  "holeMapUrl": "https://www.hole19golf.com/courses/pleasant-valley-golf-course",
+  "source": "Hole map: Hole19 mapped course page with scorecard"
+ },
+ "57": {
+  "holeMapUrl": "https://www.hole19golf.com/courses/phoenix-gold-golf-country-club",
+  "source": "Hole map: Hole19 mapped course page with scorecard"
+ },
+ "59": {
+  "holeMapUrl": "https://thegrint.com/golf-courses/rest-of-world/thailand/pattana-golf-and-sports-resort/andreas-brookei",
+  "layoutNote": "27 holes in three out-and-back nines named Andreas, Brookei and Calypso after cactus types; water tests tee and approach shots, with a lake around a helipad at the centre of the Brookei nine.",
+  "source": "Hole map: TheGrint GPS and scorecard page (combination routing); Layout note: https://www.where2golf.com/thailand/pattana-golf-club-resort/"
+ },
+ "60": {
+  "holeMapUrl": "https://www.hole19golf.com/courses/royal-thai-air-force-golf-course-thong-yai",
+  "source": "Hole map: Hole19 mapped course page with scorecard"
+ },
+ "61": {
+  "holeMapUrl": "https://www.golfcore.org/courses/sriracha-international-golf-club/",
+  "source": "Hole map: GolfCore course page"
+ },
+ "63": {
+  "holeMapUrl": "https://thegrint.com/golf-courses/rest-of-world/thailand/mission-hills-golf-club-kanchanaburi/mission-hills-golf-club-kanchanaburi",
+  "source": "Hole map: TheGrint GPS/scorecard page"
+ },
+ "64": {
+  "holeMapUrl": "https://thegrint.com/golf-courses/rest-of-world/thailand/rancho-charnvee-golf-course/rancho-charnvee-golf-course",
+  "layoutNote": "Mostly flat, wide fairways with few blind shots; water comes into play on five consecutive holes, 7 through 11, and many greens are crowned.",
+  "source": "Hole map: TheGrint GPS and scorecard page; Layout note: https://www.kimigolf.com/en/thailand/rancho-charnvee"
+ },
+ "65": {
+  "holeMapUrl": "https://www.dianapattaya.com/en/scorecard",
+  "source": "Hole map: Official website scorecard page (HEAD 200, soft-404 control passed); stored record describes a practice facility, verify current course status"
+ },
+ "66": {
+  "holeMapUrl": "https://thegrint.com/golf-courses/rest-of-world/thailand/treasure-hill-golf-club/treasure-hill-golf-club",
+  "source": "Hole map: TheGrint GPS and scorecard page"
+ },
+ "68": {
+  "holeMapUrl": "https://thegrint.com/golf-courses/rest-of-world/thailand/asia-pattaya-hotel-golf-course/asia-pattaya-hotel-golf-course",
+  "source": "Hole map: TheGrint GPS/scorecard page"
+ },
+ "69": {
+  "holeMapUrl": "https://thegrint.com/golf-courses/rest-of-world/thailand/pattavia-century-golf-club/pattavia-century-golf-club",
+  "source": "Hole map: TheGrint GPS/scorecard page"
+ },
+ "70": {
+  "holeMapUrl": "https://www.hole19golf.com/courses/palm-hills-golf-resort",
+  "source": "Hole map: Hole19 mapped course page with scorecard"
+ },
+ "71": {
+  "holeMapUrl": "https://www.hole19golf.com/courses/springfield-royal-country-club",
+  "source": "Hole map: Hole19 mapped course page with scorecard"
+ },
+ "72": {
+  "holeMapUrl": "https://thegrint.com/golf-courses/rest-of-world/thailand/adisorn-golf-course/adisorn-golf-course",
+  "source": "Hole map: TheGrint GPS/scorecard page"
+ },
+ "73": {
+  "holeMapUrl": "https://www.golfcore.org/courses/nichigo-resort-and-country-club/",
+  "source": "Hole map: GolfCore course page"
+ },
+ "74": {
+  "holeMapUrl": "https://thegrint.com/golf-courses/rest-of-world/thailand/hermes-golf-club/hermes-golf-club",
+  "source": "Hole map: TheGrint GPS/scorecard page"
+ },
+ "75": {
+  "holeMapUrl": "https://thegrint.com/golf-courses/rest-of-world/thailand/royal-hills-golf-resort-and-spa/royal-hills-golf-resort-and-spa",
+  "source": "Hole map: TheGrint GPS and scorecard page"
+ },
+ "76": {
+  "holeMapUrl": "https://thegrint.com/golf-courses/rest-of-world/thailand/royal-hua-hin-golf-course/royal-hua-hin-golf-course",
+  "source": "Hole map: TheGrint GPS/scorecard page"
+ },
+ "77": {
+  "holeMapUrl": "https://www.hole19golf.com/courses/black-mountain-golf-club",
+  "source": "Hole map: Hole19 mapped course page with scorecard"
+ },
+ "78": {
+  "holeMapUrl": "https://thegrint.com/golf-courses/rest-of-world/thailand/king-naga-golf-club/king-naga-golf-club",
+  "source": "Hole map: TheGrint GPS/scorecard page"
+ },
+ "79": {
+  "holeMapUrl": "https://www.hole19golf.com/courses/mae-klong-dam-golf-course",
+  "source": "Hole map: Hole19 mapped course page with scorecard"
+ },
+ "80": {
+  "holeMapUrl": "https://thegrint.com/golf-courses/rest-of-world/thailand/sea-pines-golf-club/sea-pines-golf-club",
+  "source": "Hole map: TheGrint GPS/scorecard page"
+ },
+ "81": {
+  "holeMapUrl": "https://www.hole19golf.com/courses/mountain-creek-golf-resort",
+  "source": "Hole map: Hole19 mapped course page with scorecard"
+ },
+ "83": {
+  "holeMapUrl": "https://thegrint.com/golf-courses/rest-of-world/thailand/majestic-creek-country-club/a-b",
+  "layoutNote": "27 holes across three nine-hole loops: Creek (A), Lake (B) and Waterfall (C); natural streams are structural hazards routed around rather than removed, with water in play throughout all three nines.",
+  "source": "Hole map: TheGrint GPS and scorecard page (combination routing); Layout note: https://www.golflux.com/course/majestic-creek-golf-club-resort/"
+ },
+ "84": {
+  "holeMapUrl": "https://www.hole19golf.com/courses/bangna-navy-golf-course",
+  "source": "Hole map: Hole19 mapped course page with scorecard"
+ },
+ "86": {
+  "holeMapUrl": "https://thegrint.com/golf-courses/rest-of-world/thailand/silky-oak-country-club/silky-oak-country-club",
+  "source": "Hole map: TheGrint GPS/scorecard page"
+ },
+ "87": {
+  "holeMapUrl": "https://www.golfcore.org/courses/st-andrews-2000/",
+  "source": "Hole map: GolfCore course page"
+ },
+ "88": {
+  "holeMapUrl": "https://www.golfcore.org/courses/9-hole-kwan-golf/",
+  "source": "Hole map: GolfCore course page"
+ },
+ "89": {
+  "holeMapUrl": "https://www.golfsavers.com/assets/image/Kaeng-Krachan-Layout.PNG",
+  "layoutNote": "27 holes: the original Lake and Valley nines plus the Jack Nicklaus Mountain nine added in 2008; Lake has water hazards, Valley weaves through denser vegetation, Mountain rises and descends through jungle with elevated greens.",
+  "source": "Hole map: GolfSavers course layout image; Layout note: https://www.len.golf/golf-courses/hua-hin/kaeng-krachan-country-club/"
+ },
+ "90": {
+  "holeMapUrl": "https://www.hole19golf.com/courses/plutaluang-royal-thai-navy-golf-course",
+  "source": "Hole map: Hole19 mapped course page with scorecard"
+ },
+ "93": {
+  "holeMapUrl": "https://www.hole19golf.com/courses/artitaya-golf-resort-kanchanaburi",
+  "source": "Hole map: Hole19 mapped course page with scorecard"
+ },
+ "94": {
+  "holeMapUrl": "https://thegrint.com/golf-courses/rest-of-world/thailand/bonanza-golf-and-country-club/bonanza-golf-and-country-club",
+  "source": "Hole map: TheGrint GPS/scorecard page"
+ },
+ "95": {
+  "holeMapUrl": "https://thegrint.com/golf-courses/rest-of-world/thailand/toscana-valley-golf-club/toscana-valley-golf-club",
+  "source": "Hole map: TheGrint GPS and scorecard page"
+ },
+ "96": {
+  "holeMapUrl": "https://thegrint.com/golf-courses/rest-of-world/thailand/eastern-star-golf-course/eastern-star-golf-course",
+  "source": "Hole map: TheGrint GPS/scorecard page"
+ },
+ "97": {
+  "holeMapUrl": "https://www.golfcore.org/courses/springfield-royal-countryclub-a-course/",
+  "source": "Hole map: GolfCore course page"
+ },
+ "98": {
+  "holeMapUrl": "https://www.hole19golf.com/courses/lakeview-golf-club",
+  "layoutNote": "36 holes in four nine-hole loops, Mountain (A), Lake (B), Desert (C) and Links (D), combined into par-72 rounds; A and B use mature trees, streams and water, C and D are longer and more open.",
+  "source": "Hole map: Hole19 mapped course page with scorecard; Layout note: https://www.fairwaysofeden.com/golf-courses-in-thailand/hua-hin-golf-courses/lake-view-golf-club/"
+ },
+ "99": {
+  "holeMapUrl": "https://www.golfcore.org/courses/lakeview-golfcourse/",
+  "source": "Hole map: GolfCore course page"
+ },
+ "100": {
+  "holeMapUrl": "https://www.golfcore.org/courses/springfield-royal-country-club-b-course/",
+  "source": "Hole map: GolfCore course page"
+ },
+ "101": {
+  "holeMapUrl": "https://www.golfcore.org/courses/springfield-royal-country-club-c-course/",
+  "source": "Hole map: GolfCore course page"
+ },
+ "102": {
+  "holeMapUrl": "https://thegrint.com/golf-courses/rest-of-world/thailand/grand-prix-golf-club/grand-prix-golf-club",
+  "source": "Hole map: TheGrint GPS/scorecard page"
+ },
+ "103": {
+  "holeMapUrl": "https://www.golfcore.org/courses/black-mountain-west-course/",
+  "source": "Hole map: GolfCore course page"
+ },
+ "105": {
+  "holeMapUrl": "https://www.hole19golf.com/courses/hua-hin-korea-golf-club",
+  "source": "Hole map: Hole19 mapped course page with scorecard"
+ },
+ "106": {
+  "holeMapUrl": "https://www.hole19golf.com/courses/fort-thanarat-golf-club",
+  "source": "Hole map: Hole19 mapped course page with scorecard"
+ },
+ "107": {
+  "holeMapUrl": "https://www.golfcore.org/courses/chao-phraya-golf-course/",
+  "source": "Hole map: GolfCore course page"
+ },
+ "108": {
+  "holeMapUrl": "https://thegrint.com/golf-courses/rest-of-world/thailand/srinakarin-dam-golf-course/srinakarin-dam-golf-course",
+  "source": "Hole map: TheGrint GPS/scorecard page"
+ },
+ "109": {
+  "holeMapUrl": "https://www.golfcore.org/courses/dpm-golf-course/",
+  "source": "Hole map: GolfCore course page"
+ },
+ "110": {
+  "holeMapUrl": "https://www.golfcore.org/courses/chatrium-golf-resort-soi-dao/",
+  "source": "Hole map: GolfCore course page"
+ },
+ "111": {
+  "holeMapUrl": "https://www.hole19golf.com/courses/suer-park-golf-course",
+  "source": "Hole map: Hole19 mapped course page with scorecard"
+ },
+ "112": {
+  "holeMapUrl": "https://www.golfcore.org/courses/wing-5-golf-club/",
+  "scorecard": "9 holes par 36 (stored data; final hole along the sea, about 3000 m per reviewer in stored review). No published tee-by-tee yardage found in searches 2026-12-23.",
+  "source": "Hole map: GolfCore course page; Scorecard/layout research: stored course record review/style fields; machair.golf listing https://machair.golf/en/thailand/wing-5-golf-club-w231883494/ has no par/yardage"
+ },
+ "113": {
+  "holeMapUrl": "https://www.golfcore.org/courses/9-hole-golf-course/",
+  "scorecard": "Stored record: 9 holes par 34, identity as EGAT Vajiralongkorn Dam/Khao Laem course not uniquely proven. EGAT/Khun Saichol material confirms 9- and 18-hole round options at Vajiralongkorn Dam but publishes no par/yardage card found 2026-12-23.",
+  "source": "Hole map: GolfCore course page; Scorecard/layout research: https://thaivoya.com/en/guides/kanchanaburi-egat-golf-srinagarind-or-vajiralongkorn-driving-range-or-round (checked against EGAT pages)"
+ },
+ "114": {
+  "holeMapUrl": "https://www.golfcore.org/courses/ozone/",
+  "source": "Hole map: GolfCore course page"
+ },
+ "115": {
+  "holeMapUrl": "https://www.golfcore.org/courses/triple-nut-par-3-golf-course/",
+  "source": "Hole map: GolfCore course page"
+ },
+ "116": {
+  "holeMapUrl": "https://thegrint.com/golf-courses/rest-of-world/thailand/dongpukurd-golf-course/dongpukurd-golf-course",
+  "source": "Hole map: TheGrint GPS/scorecard page"
+ },
+ "117": {
+  "holeMapUrl": "https://thegrint.com/golf-courses/rest-of-world/thailand/silver-star-golf-course/silver-star-golf-course",
+  "source": "Hole map: TheGrint GPS/scorecard page"
+ },
+ "118": {
+  "holeMapUrl": "https://www.hole19golf.com/courses/siharatdechochai-golf-course",
+  "scorecard": "Conflicting records: stored data has 9 holes par 36, 3242 yd; GolfLux lists 18 holes par 72, 6701 yd, tee chart Blue 5787 yd 69.4/113, Red 5168 yd 69.9/113 (no black/white in chart). Treat GolfLux figures as unverified until club confirms holes.",
+  "source": "Hole map: Hole19 mapped course page with scorecard; Scorecard/layout research: https://www.golflux.com/course/siharatdechochai-golf-course/"
+ },
+ "120": {
+  "holeMapUrl": "https://thegrint.com/golf-courses/rest-of-world/thailand/bhumibol-dam-golf-club/bhumibol-dam-golf-club",
+  "source": "Hole map: TheGrint GPS/scorecard page"
+ },
+ "121": {
+  "holeMapUrl": "https://www.hole19golf.com/courses/sirikit-dam-golf-course",
+  "source": "Hole map: Hole19 mapped course page with scorecard"
+ },
+ "123": {
+  "holeMapUrl": "https://thegrint.com/golf-courses/rest-of-world/thailand/sri-thani-golf-forest/sri-thani-golf-forest",
+  "scorecard": "9 holes par 36, par sequence 4,5,3,4,4,5,4,3,4. Hole19 blue card: 306,484,144,329,315,517,329,158,356 = 2938 (units as listed). Deemples/GolfLux list length 3372 yd; Udon Map lists 3217 yd blue tees, so total length conflicts by source.",
+  "layoutNote": "Forested 9-hole layout on the edge of Udon Thani, played twice for 18 (GolfLux/Thailand Golf Guide reviews).",
+  "source": "Hole map: TheGrint GPS/scorecard page; Scorecard/layout research: https://www.hole19golf.com/courses/sri-thani-golf-forest and https://deemples.com/th-en/course/sri-thani-golf-forest"
+ },
+ "124": {
+  "holeMapUrl": "https://thegrint.com/golf-courses/rest-of-world/thailand/royal-samui-golf-and-country-club/royal-samui-golf-and-country-club",
+  "source": "Hole map: TheGrint GPS/scorecard page"
+ },
+ "125": {
+  "holeMapUrl": "https://www.golfcore.org/courses/nong-samrong-golf-course/",
+  "scorecard": "9 holes, 2345 yd white tees. Par conflicts: Udon Map and ThailandGolfCourses list par 33 (2320-2345 yd); Life in Thailand hole-by-hole and OpenGolfEvents list par 34, mainly par 3s and 4s with the 9th the only par 5.",
+  "layoutNote": "Short Thai Army course north of Udon Thani; water/lake in play early, 9th is a dogleg par 5 with a water hazard after the bend (Life in Thailand).",
+  "source": "Hole map: GolfCore course page; Scorecard/layout research: https://lifeinthailand.weebly.com/nong-samrong-golf-course.html and https://www.udon-map.com/en/udon-thani/activities.html"
+ },
+ "126": {
+  "scorecard": "Par/yardage conflict, no tee card found: Deemples lists 9 holes par 36, length not published; LENGOLF lists 18 holes par 72 as two par-36 nine-hole loops. No yardage in either source.",
+  "layoutNote": "LENGOLF describes two distinct nine-hole loops in hills above Phrae forming an 18-hole par-72 layout; Deemples lists a single 9-hole course, so loop count is unverified.",
+  "source": "Scorecard/layout research: https://deemples.com/th-en/course/wiang-ko-sai-golf-club and https://www.len.golf/golf-courses/chiang-rai/wiang-ko-sai-golf-club/"
+ },
+ "127": {
+  "holeMapUrl": "https://www.golfcore.org/courses/baan-suan-golf-course/",
+  "source": "Hole map: GolfCore course page Official layout page https://baansuankhunta.com/layout returned 404 on fresh HEAD checks on 23 Dec 2026, so the GolfCore map page is used instead."
+ },
+ "128": {
+  "holeMapUrl": "https://www.golfcore.org/courses/rattanarangsan-camp-golf-course/",
+  "source": "Hole map: GolfCore course page"
+ },
+ "129": {
+  "holeMapUrl": "https://www.hole19golf.com/courses/suppasit-prasong-golf-course",
+  "scorecard": "GolfLux destination listing: 18 holes par 72, 6644 yd. Other directories list 9 holes with no par/yardage, so holes/par conflict; no tee-by-tee card found.",
+  "source": "Hole map: Hole19 mapped course page with scorecard; Scorecard/layout research: https://www.golflux.com/destination/ubon-ratchathani-golf-courses/"
+ },
+ "131": {
+  "holeMapUrl": "https://thegrint.com/golf-courses/rest-of-world/thailand/victory-park-golf-and-country-club/victory-park-golf-and-country-club",
+  "source": "Hole map: TheGrint GPS/scorecard page"
+ },
+ "132": {
+  "holeMapUrl": "https://www.golfpass.com/travel-advisor/courses/39830-mae-moh-golf-course/scorecard-and-layout",
+  "source": "Hole map: GolfPass scorecard-and-layout page (from directoryUrl)"
+ },
+ "133": {
+  "holeMapUrl": "https://www.golfpass.com/travel-advisor/courses/38114-nong-khai-golf-course/scorecard-and-layout",
+  "source": "Hole map: GolfPass scorecard-and-layout page (from directoryUrl)"
+ },
+ "134": {
+  "holeMapUrl": "https://www.golfcore.org/courses/happy-life-golf-center/",
+  "source": "Hole map: GolfCore course page"
+ },
+ "135": {
+  "holeMapUrl": "https://thegrint.com/golf-courses/rest-of-world/thailand/mukdahan-golf-club/mukdahan-golf-club",
+  "source": "Hole map: TheGrint GPS/scorecard page"
+ },
+ "136": {
+  "holeMapUrl": "https://www.hole19golf.com/courses/sirindhorn-dam-golf-course",
+  "source": "Hole map: Hole19 mapped course page with scorecard"
+ },
+ "137": {
+  "holeMapUrl": "https://www.hole19golf.com/courses/artitaya-golf-resort",
+  "source": "Hole map: Hole19 mapped course page with scorecard"
+ },
+ "138": {
+  "holeMapUrl": "https://www.hole19golf.com/courses/chiangmai-inthanon-golf-resort",
+  "source": "Hole map: Hole19 mapped course page with scorecard"
+ },
+ "139": {
+  "holeMapUrl": "https://thegrint.com/golf-courses/rest-of-world/thailand/hariphunchai-golf-club/hariphunchai-golf-club",
+  "scorecard": "9 holes par 36, par sequence 4,5,3,4,4,4,3,4,5. Tees: Black 3516 yd rating 36.15 slope 123 (GolfPass, via CMGT), Blue 3291, White 3076, Red 2757. TheGrint doubles the nine to 18/par 72.",
+  "layoutNote": "Water in play on six of the nine holes (GolfLux).",
+  "source": "Hole map: TheGrint GPS/scorecard page; Scorecard/layout research: https://cmgtgolf.com/travel-guide/hariphunchai-golf-club-review (citing GolfPass scorecard) and https://www.golflux.com/course/hariphunchai-golf-club/"
+ },
+ "142": {
+  "holeMapUrl": "https://www.golfcore.org/courses/north-hills-golf-club/",
+  "layoutNote": "Compact 18-hole city course where water, bunkering and positional approaches define the layout, with Doi Suthep views; front nine longer from the black tees, inward half shorter with tighter water relationships.",
+  "source": "Hole map: GolfCore traced course map page; scorecard yardages may be placeholder GolfCore slug uses plural North Hills; treated as North Hill Golf Club, Chiang Mai, verify identity before publishing.; Layout note: https://www.fairwaysofeden.com/golf-courses-in-thailand/chiang-mai-golf-courses/north-hill-golf-club/"
+ },
+ "143": {
+  "holeMapUrl": "https://www.golfpass.com/travel-advisor/courses/37903-hang-dong-golf-club/scorecard-and-layout",
+  "source": "Hole map: GolfPass scorecard-and-layout page (from directoryUrl)"
+ },
+ "144": {
+  "holeMapUrl": "https://thegrint.com/golf-courses/rest-of-world/thailand/chiang-mai-gymkhana-club/chiang-mai-gymkhana-club",
+  "source": "Hole map: TheGrint GPS and scorecard page"
+ },
+ "145": {
+  "holeMapUrl": "https://www.golfcore.org/courses/star-dome-golf-club-wing-41/",
+  "source": "Hole map: GolfCore course page"
+ },
+ "146": {
+  "holeMapUrl": "https://www.golfcore.org/courses/lanna-golf-club/",
+  "source": "Hole map: GolfCore course page"
+ },
+ "147": {
+  "holeMapUrl": "https://thegrint.com/golf-courses/rest-of-world/thailand/kirinara-golf-course/kirinara-golf-course",
+  "source": "Hole map: TheGrint GPS/scorecard page"
+ },
+ "151": {
+  "holeMapUrl": "https://thegrint.com/golf-courses/rest-of-world/thailand/tublamu-navy-golf-course/tublamu-navy-golf-course",
+  "source": "Hole map: TheGrint GPS/scorecard page"
+ },
+ "152": {
+  "holeMapUrl": "https://thegrint.com/golf-courses/rest-of-world/thailand/hula-hula-golf-club/hula-hula-golf-club",
+  "source": "Hole map: TheGrint GPS/scorecard page"
+ },
+ "158": {
+  "holeMapUrl": "https://www.golfpass.com/travel-advisor/courses/37936-maekok-golf-course/scorecard-and-layout",
+  "source": "Hole map: GolfPass scorecard-and-layout page (from directoryUrl)"
+ },
+ "160": {
+  "holeMapUrl": "https://www.hole19golf.com/courses/331-golf-club",
+  "source": "Hole map: Hole19 mapped course page with scorecard"
+ },
+ "163": {
+  "holeMapUrl": "https://thegrint.com/golf-courses/rest-of-world/thailand/alpine-golf-club/alpine-golf-club",
+  "scorecard": "18 holes par 72 (36/36), par sequence 4,4,3,4,5,3,5,4,4 / 4,4,3,4,5,3,4,5,4. Tees (Birdie/GolfLux): Black 7100 yd (hole-by-hole sums 7080), Blue 6579, White 6048, Red 5226. GolfAsian lists 7044 yd back tees, so back-tee length varies by source.",
+  "layoutNote": "Ron Garl design built up from flat rice-paddy/farmland into hilly, undulating terrain with streams, ponds and island-style greens on the 7th and 11th (Birdie/GolfForKings).",
+  "source": "Hole map: TheGrint GPS and scorecard page Duplicate record: same course as id 30 Alpine Golf Club, same mapped page.; Scorecard/layout research: https://birdie.in.th/en/golf-courses/thailand/bangkok/don-mueang/alpine-golf-and-sports-club and https://www.golflux.com/course/alpine-golf-and-sports-club/"
+ },
+ "164": {
+  "holeMapUrl": "https://thegrint.com/golf-courses/rest-of-world/thailand/aquella-golf-and-country-club/aquella-golf-and-country-club",
+  "source": "Hole map: TheGrint GPS/scorecard page"
+ },
+ "166": {
+  "holeMapUrl": "https://www.hole19golf.com/courses/ayodhya-links",
+  "source": "Hole map: Hole19 mapped course page with scorecard"
+ },
+ "167": {
+  "holeMapUrl": "https://thegrint.com/golf-courses/rest-of-world/thailand/bangpakong-riverside-country-club/bangpakong-riverside-country-club",
+  "source": "Hole map: TheGrint GPS/scorecard page"
+ },
+ "168": {
+  "holeMapUrl": "https://thegrint.com/golf-courses/rest-of-world/thailand/bangpoo-golf-and-sport-club/bangpoo-golf-and-sport-club",
+  "source": "Hole map: TheGrint GPS/scorecard page"
+ },
+ "169": {
+  "holeMapUrl": "https://www.hole19golf.com/courses/bangsai-country-club",
+  "source": "Hole map: Hole19 mapped course page with scorecard"
+ },
+ "170": {
+  "holeMapUrl": "https://thegrint.com/golf-courses/rest-of-world/thailand/best-ocean-golf/best-ocean-golf",
+  "source": "Hole map: TheGrint GPS/scorecard page"
+ },
+ "171": {
+  "holeMapUrl": "https://thegrint.com/golf-courses/rest-of-world/thailand/blue-canyon-country-club/canyon",
+  "layoutNote": "Canyon Course: water on ten of 18 holes and about 80 bunkers, with ravine and laterite cliff features.",
+  "source": "Hole map: TheGrint GPS and scorecard page (Canyon Course); Layout note: https://www.kimigolf.com/en/thailand/blue-canyon/canyon"
+ },
+ "172": {
+  "holeMapUrl": "https://thegrint.com/golf-courses/rest-of-world/thailand/blue-canyon-country-club/lakes",
+  "source": "Hole map: TheGrint GPS and scorecard page (combination routing)"
+ },
+ "173": {
+  "holeMapUrl": "https://thegrint.com/golf-courses/rest-of-world/thailand/blue-sapphire-golf-and-resort/canyon",
+  "layoutNote": "36 holes split into the 18-hole Canyon Course (A and B nines, Blue Sapphire and Yellow Sapphire) and 18-hole Ocean Course (C and D nines); water comes into play often on Canyon and all its par 3s are downhill over water.",
+  "source": "Hole map: TheGrint GPS and scorecard page (Canyon Course, A and B nines); Ocean Course page also verified: https://thegrint.com/golf-courses/rest-of-world/thailand/blue-sapphire-golf-and-resort/ocean; Layout note: https://www.golflux.com/course/blue-sapphire-golf-resort/"
+ },
+ "174": {
+  "layoutNote": "Former mining site layout of cliffs and severe drop-offs, with large deep pot bunkers, fairway-edge drop-offs and undulating greens.",
+  "source": "Layout note: https://www.golflux.com/course/blue-star-golf-course/"
+ },
+ "177": {
+  "holeMapUrl": "https://www.golfcore.org/courses/chao-phraya-golf-course/",
+  "source": "Hole map: GolfCore traced course map page; scorecard yardages may be placeholder Same mapped page as id 107 Chao Phraya Golf Course (Chaophraya Dam), likely duplicate records."
+ },
+ "178": {
+  "holeMapUrl": "https://thegrint.com/golf-courses/rest-of-world/thailand/chatrium-golf-resort-soi-dao-chanthaburi/chatrium-golf-resort-soi-dao-chanthaburi",
+  "source": "Hole map: TheGrint GPS/scorecard page"
+ },
+ "179": {
+  "holeMapUrl": "https://www.hole19golf.com/courses/chiangmai-highlands-golf-spa-resort",
+  "source": "Hole map: Hole19 mapped course page with scorecard"
+ },
+ "180": {
+  "holeMapUrl": "https://thegrint.com/golf-courses/rest-of-world/thailand/pattavia-century-golf-club/pattavia-century-golf-club",
+  "source": "Hole map: TheGrint GPS/scorecard page"
+ },
+ "182": {
+  "holeMapUrl": "https://thegrint.com/golf-courses/rest-of-world/thailand/chulabhorn-golf-course/chulabhorn-golf-course",
+  "source": "Hole map: TheGrint GPS/scorecard page"
+ },
+ "183": {
+  "holeMapUrl": "https://www.hole19golf.com/courses/crystal-lake-golf-club",
+  "source": "Hole map: Hole19 mapped course page with scorecard"
+ },
+ "184": {
+  "holeMapUrl": "https://thegrint.com/golf-courses/rest-of-world/thailand/dancoon-golf-club/dancoon-golf-club",
+  "source": "Hole map: TheGrint GPS/scorecard page"
+ },
+ "186": {
+  "holeMapUrl": "https://thegrint.com/golf-courses/rest-of-world/thailand/evergreen-hills-golf-club-and-resort/evergreen-hills-golf-club-and-resort",
+  "source": "Hole map: TheGrint GPS/scorecard page"
+ },
+ "187": {
+  "holeMapUrl": "https://thegrint.com/golf-courses/rest-of-world/thailand/sir-james-country-club/sir-james-country-club",
+  "source": "Hole map: TheGrint GPS/scorecard page"
+ },
+ "188": {
+  "holeMapUrl": "https://www.golfcore.org/courses/friendship-meadows-country-club/",
+  "source": "Hole map: GolfCore course page"
+ },
+ "189": {
+  "holeMapUrl": "https://www.golfsavers.com/assets/image/Gassan-Khuntan-Golf-Resort-Layout.jpg",
+  "layoutNote": "27 holes in three nines: White Bridge (A, par 36), River (B, par 36) and Mountain (C, par 35); the two valley nines are water-heavy with pond carries and doglegs around lakes, Mountain climbs with more elevation and tree cover.",
+  "source": "Hole map: GolfSavers course layout image; Layout note: https://cmgtgolf.com/travel-guide/gassan-khuntan-golf-review"
+ },
+ "191": {
+  "holeMapUrl": "https://thegrint.com/golf-courses/rest-of-world/thailand/gassan-panorama-golf-club/gassan-panorama-golf-club",
+  "source": "Hole map: TheGrint GPS/scorecard page"
+ },
+ "192": {
+  "holeMapUrl": "https://thegrint.com/golf-courses/rest-of-world/thailand/king-naga-golf-club/king-naga-golf-club",
+  "source": "Hole map: TheGrint GPS and scorecard page Great Lake is now King Naga; same mapped page as id 78 King Naga Golf Club."
+ },
+ "193": {
+  "holeMapUrl": "https://www.golfcore.org/courses/happy-city-golf-resort/",
+  "source": "Hole map: GolfCore course page"
+ },
+ "194": {
+  "holeMapUrl": "https://thegrint.com/golf-courses/rest-of-world/thailand/hat-yai-resort-and-golf-club/hat-yai-resort-and-golf-club",
+  "source": "Hole map: TheGrint GPS/scorecard page"
+ },
+ "195": {
+  "holeMapUrl": "https://www.hole19golf.com/courses/hillside-country-home-golf-resort",
+  "source": "Hole map: Hole19 mapped course page with scorecard"
+ },
+ "197": {
+  "holeMapUrl": "https://www.golfpass.com/travel-advisor/courses/37906-jiraprawat-golf-course/scorecard-and-layout",
+  "source": "Hole map: GolfPass scorecard-and-layout page (from directoryUrl)"
+ },
+ "198": {
+  "holeMapUrl": "https://thegrint.com/golf-courses/rest-of-world/thailand/field-marshal-plak-piboonsongkram-golf-course/field-marshal-plak-piboonsongkram-golf-course",
+  "source": "Hole map: TheGrint GPS/scorecard page"
+ },
+ "199": {
+  "holeMapUrl": "https://thegrint.com/golf-courses/rest-of-world/thailand/jungle-golf-club/jungle-golf-club",
+  "source": "Hole map: TheGrint GPS/scorecard page"
+ },
+ "201": {
+  "holeMapUrl": "https://www.golfpass.com/travel-advisor/courses/37910-kantarat-golf-course/scorecard-and-layout",
+  "source": "Hole map: GolfPass scorecard-and-layout page (from directoryUrl)"
+ },
+ "204": {
+  "holeMapUrl": "https://www.hole19golf.com/courses/ket-udomsak-golf-club",
+  "source": "Hole map: Hole19 mapped course page with scorecard"
+ },
+ "205": {
+  "holeMapUrl": "https://thegrint.com/golf-courses/rest-of-world/thailand/the-khao-cha-ngok-golf-club/the-khao-cha-ngok-golf-club",
+  "source": "Hole map: TheGrint GPS/scorecard page"
+ },
+ "206": {
+  "holeMapUrl": "https://thegrint.com/golf-courses/rest-of-world/thailand/khao-yai-country-club/khao-yai-country-club",
+  "source": "Hole map: TheGrint GPS/scorecard page"
+ },
+ "207": {
+  "holeMapUrl": "https://www.golfpass.com/travel-advisor/courses/37915-kiarti-thanee-country-club/scorecard-and-layout",
+  "source": "Hole map: GolfPass scorecard-and-layout page (from directoryUrl)"
+ },
+ "209": {
+  "holeMapUrl": "https://thegrint.com/golf-courses/rest-of-world/thailand/koh-hong-golf-club/koh-hong-golf-club",
+  "source": "Hole map: TheGrint GPS/scorecard page"
+ },
+ "210": {
+  "holeMapUrl": "https://www.golfcore.org/courses/korat-country-club-golf-resort/",
+  "source": "Hole map: GolfCore traced course map page; scorecard yardages may be placeholder"
+ },
+ "212": {
+  "holeMapUrl": "https://www.golfsavers.com/assets/image/Krung-Kavee-Layout.jpg",
+  "source": "Hole map: GolfSavers course layout image"
+ },
+ "214": {
+  "holeMapUrl": "https://www.hole19golf.com/courses/kamlung-ake-golf-course",
+  "source": "Hole map: Hole19 mapped course page with scorecard"
+ },
+ "215": {
+  "holeMapUrl": "https://www.lagunagolfphuket.com/golf-course-layout/",
+  "source": "Hole map: Official website golf-course-layout page (HEAD 200, soft-404 control passed)"
+ },
+ "216": {
+  "holeMapUrl": "https://www.hole19golf.com/courses/lakewood-country-club",
+  "source": "Hole map: Hole19 mapped course page with scorecard"
+ },
+ "218": {
+  "holeMapUrl": "https://thegrint.com/golf-courses/rest-of-world/thailand/loch-palm-golf-club/loch-palm-golf-club",
+  "source": "Hole map: TheGrint GPS/scorecard page"
+ },
+ "219": {
+  "holeMapUrl": "https://thegrint.com/golf-courses/rest-of-world/thailand/lotus-valley-golf-resort/lotus-valley-golf-resort",
+  "source": "Hole map: TheGrint GPS/scorecard page"
+ },
+ "221": {
+  "holeMapUrl": "https://maejogolfclub.com/hole-by-hole",
+  "source": "Hole map: Official website hole-by-hole page (HEAD 200 on probe and on recheck; one fresh HEAD check returned 404, so the page may be intermittent)"
+ },
+ "222": {
+  "holeMapUrl": "https://www.hole19golf.com/courses/mida-golf-club-the-lion-hills-golf-country-club",
+  "source": "Hole map: Hole19 mapped course page with scorecard"
+ },
+ "223": {
+  "holeMapUrl": "https://www.hole19golf.com/courses/milford-golf-club",
+  "source": "Hole map: Hole19 mapped course page with scorecard"
+ },
+ "224": {
+  "holeMapUrl": "https://thegrint.com/golf-courses/rest-of-world/thailand/mission-hills-phuket-golf-course/mission-hills-phuket-golf-course",
+  "layoutNote": "Nicklaus layout among mangroves on the coast; water in play on seven holes, sea views at the par-3 4th and par-5 13th, and the 18th finishes to a choice of two greens.",
+  "source": "Hole map: TheGrint GPS and scorecard page; Layout note: https://gogolfnow.com/thailand-golf/phuket-golf/mission-hills-phuket/"
+ },
+ "225": {
+  "holeMapUrl": "https://www.hole19golf.com/courses/wangnoi-prestige-golf-club",
+  "source": "Hole map: Hole19 mapped course page with scorecard"
+ },
+ "226": {
+  "holeMapUrl": "https://www.hole19golf.com/courses/my-ozone-golf-club-khao-yai",
+  "source": "Hole map: Hole19 mapped course page with scorecard"
+ },
+ "228": {
+  "layoutNote": "27 holes across three combinable nine-hole loops on rolling countryside, with mature trees and water hazards worked into several fairways; any two loops form an 18-hole round.",
+  "source": "Layout note: https://www.thaiholidayguide.com/attraction/narai-hill-golf-resort-and-country-club/"
+ },
+ "229": {
+  "holeMapUrl": "https://www.northernrangsit.com/course-layout/",
+  "source": "Hole map: Official website course-layout page (HEAD 200, soft-404 control passed)"
+ },
+ "231": {
+  "holeMapUrl": "https://thegrint.com/golf-courses/rest-of-world/thailand/pakasai-country-club/pakasai-country-club",
+  "source": "Hole map: TheGrint GPS/scorecard page"
+ },
+ "232": {
+  "holeMapUrl": "https://www.golfsavers.com/assets/image/Palm-Hills-Layout.PNG",
+  "layoutNote": "Front nine on gentle ground among palms and lakes; back nine climbs into hills with Gulf of Thailand views, water hazards and fast, tricky greens.",
+  "source": "Hole map: GolfSavers course layout image; Layout note: https://www.golfsavers.com/thailand/hua-hin-golf-courses/palm-hills-golf-club"
+ },
+ "233": {
+  "holeMapUrl": "https://thegrint.com/golf-courses/rest-of-world/thailand/panorama-golf-and-country-club/panorama-golf-and-country-club",
+  "source": "Hole map: TheGrint GPS/scorecard page"
+ },
+ "234": {
+  "holeMapUrl": "https://www.hole19golf.com/courses/panurangsi-golf-club",
+  "source": "Hole map: Hole19 mapped course page with scorecard"
+ },
+ "235": {
+  "holeMapUrl": "https://thegrint.com/golf-courses/rest-of-world/thailand/hermes-golf-club/hermes-golf-club",
+  "source": "Hole map: TheGrint GPS and scorecard page Parichat is now Hermes Golf Club; same mapped page as id 74 Hermes Golf Club."
+ },
+ "237": {
+  "holeMapUrl": "https://thegrint.com/golf-courses/rest-of-world/thailand/pattavia-century-golf-club/pattavia-century-golf-club",
+  "source": "Hole map: TheGrint GPS/scorecard page"
+ },
+ "239": {
+  "holeMapUrl": "https://www.golfcore.org/courses/phuket-country-club/",
+  "source": "Hole map: GolfCore course page"
+ },
+ "240": {
+  "scorecard": "ScoringZone lists 18 holes par 72, parkland, no yardage/tee card. Golf & Travel header lists 9 holes while its body says 18, so holes conflict; no yardage found.",
+  "source": "Scorecard/layout research: https://courses.scoringzonegolf.app/club/phutthalung-golf-club"
+ },
+ "242": {
+  "holeMapUrl": "https://www.hole19golf.com/courses/phoenix-gold-golf-bangkok",
+  "source": "Hole map: Hole19 mapped course page with scorecard"
+ },
+ "243": {
+  "holeMapUrl": "https://www.hole19golf.com/courses/prime-city-golf-club",
+  "scorecard": "18 holes par 72 (36/36), par sequence 4,5,4,3,4,5,4,3,4 / 4,5,4,3,4,5,4,3,4. Tees conflict by source: TheGrint (as Prime Golf and Resort) Gold 7117 yd 74.9/131, Blue 6605 73.1/123, White 6225 70.7/121; GolfBangkok lists Black 7234, Blue 6746, White 6352, Yellow 5895, Red 5388, no rating/slope. Hole19 blue card totals 6033 m.",
+  "layoutNote": "Flat terrain layout in Nakhon Nayok (Deemples/MonkeyTravel).",
+  "source": "Hole map: Hole19 mapped course page with scorecard; Scorecard/layout research: https://thegrint.com/golf-courses/rest-of-world/thailand/prime-golf-and-resort/prime-golf-and-resort and https://www.golfbangkok.com/bangkok-golf-courses/prime-city-golf-club and https://www.hole19golf.com/courses/prime-city-golf-club"
+ },
+ "245": {
+  "holeMapUrl": "https://www.golfcore.org/courses/rangsit-sports-club/",
+  "source": "Hole map: GolfCore course page"
+ },
+ "246": {
+  "holeMapUrl": "https://www.hole19golf.com/courses/recruit-training-center-golf-course",
+  "source": "Hole map: Hole19 mapped course page with scorecard"
+ },
+ "249": {
+  "holeMapUrl": "https://www.golfcore.org/courses/roi-et-golf-club/",
+  "source": "Hole map: GolfCore course page"
+ },
+ "253": {
+  "holeMapUrl": "https://www.golfcore.org/courses/royal-dusit-golf-club/",
+  "source": "Hole map: GolfCore course page"
+ },
+ "256": {
+  "holeMapUrl": "https://thegrint.com/golf-courses/rest-of-world/thailand/royal-thai-fleet-golf-course/royal-thai-fleet-golf-course",
+  "source": "Hole map: TheGrint GPS and scorecard page Single mapped page for Royal Thai Fleet Golf Course; it does not separate the A, B and C records (ids 256, 257, 258)."
+ },
+ "257": {
+  "holeMapUrl": "https://thegrint.com/golf-courses/rest-of-world/thailand/royal-thai-fleet-golf-course/royal-thai-fleet-golf-course",
+  "source": "Hole map: TheGrint GPS and scorecard page Single mapped page for Royal Thai Fleet Golf Course; it does not separate the A, B and C records (ids 256, 257, 258)."
+ },
+ "258": {
+  "holeMapUrl": "https://thegrint.com/golf-courses/rest-of-world/thailand/royal-thai-fleet-golf-course/royal-thai-fleet-golf-course",
+  "source": "Hole map: TheGrint GPS and scorecard page Single mapped page for Royal Thai Fleet Golf Course; it does not separate the A, B and C records (ids 256, 257, 258)."
+ },
+ "260": {
+  "holeMapUrl": "https://thegrint.com/golf-courses/rest-of-world/thailand/sand-creek-golf-course/sand-creek-golf-course",
+  "source": "Hole map: TheGrint GPS/scorecard page"
+ },
+ "261": {
+  "holeMapUrl": "https://thegrint.com/golf-courses/rest-of-world/thailand/santiburi-country-club/santiburi-country-club",
+  "source": "Hole map: TheGrint GPS/scorecard page"
+ },
+ "262": {
+  "holeMapUrl": "https://www.hole19golf.com/courses/santiburi-samui-country-club",
+  "source": "Hole map: Hole19 mapped course page with scorecard"
+ },
+ "263": {
+  "holeMapUrl": "https://www.sawangresortgolf.com/the-course",
+  "source": "Hole map: Official website course page, the-course path (HEAD 200, soft-404 control passed); replaces GolfCore map page"
+ },
+ "265": {
+  "holeMapUrl": "https://www.hole19golf.com/courses/siam-country-club-bangkok",
+  "source": "Hole map: Hole19 mapped course page with scorecard"
+ },
+ "267": {
+  "holeMapUrl": "https://thegrint.com/golf-courses/rest-of-world/thailand/southern-hills-golf-and-country-club/southern-hills-golf-and-country-club",
+  "source": "Hole map: TheGrint GPS/scorecard page"
+ },
+ "268": {
+  "holeMapUrl": "https://thegrint.com/golf-courses/rest-of-world/thailand/srinakarin-dam-golf-course/srinakarin-dam-golf-course",
+  "source": "Hole map: TheGrint GPS/scorecard page"
+ },
+ "269": {
+  "holeMapUrl": "https://thegrint.com/golf-courses/rest-of-world/thailand/stonehill-golf-club/stonehill-golf-club",
+  "layoutNote": "Kyle Phillips layout sculpted from a flat clay and rice-paddy site into contoured landforms up to 14 metres high, with two creeks merging at the 10th and flowing to a large lake by the 14th and 17th greens.",
+  "source": "Hole map: TheGrint GPS and scorecard page; Layout note: https://www.golfdaily.com/stonehill-a-new-level-for-thai-golf/"
+ },
+ "270": {
+  "holeMapUrl": "https://thegrint.com/golf-courses/rest-of-world/thailand/subhapruek-golf-course/subhapruek-golf-course",
+  "source": "Hole map: TheGrint GPS/scorecard page"
+ },
+ "273": {
+  "holeMapUrl": "https://thegrint.com/golf-courses/rest-of-world/thailand/suranaree-golf-club/suranaree-golf-club",
+  "source": "Hole map: TheGrint GPS/scorecard page"
+ },
+ "274": {
+  "holeMapUrl": "https://thegrint.com/golf-courses/rest-of-world/thailand/surin-army-golf-course/surin-army-golf-course",
+  "source": "Hole map: TheGrint GPS/scorecard page"
+ },
+ "275": {
+  "holeMapUrl": "https://www.hole19golf.com/courses/phoenix-gold-golf-bangkok",
+  "source": "Hole map: Hole19 mapped course page with scorecard"
+ },
+ "276": {
+  "holeMapUrl": "https://www.hole19golf.com/courses/thanya-golf-club",
+  "source": "Hole map: Hole19 mapped course page with scorecard"
+ },
+ "277": {
+  "holeMapUrl": "https://www.hole19golf.com/courses/marines-golf-course",
+  "source": "Hole map: Hole19 mapped course page with scorecard Hole19 slug thai-marine-golf-course redirects to marines-golf-course."
+ },
+ "281": {
+  "holeMapUrl": "https://www.hole19golf.com/courses/the-pine-golf-lodge",
+  "source": "Hole map: Hole19 mapped course page with scorecard"
+ },
+ "285": {
+  "holeMapUrl": "https://thegrint.com/golf-courses/rest-of-world/thailand/tong-thai-banrai-golf-course/tong-thai-banrai-golf-course",
+  "source": "Hole map: TheGrint GPS and scorecard page"
+ },
+ "287": {
+  "holeMapUrl": "https://thegrint.com/golf-courses/rest-of-world/thailand/ubolratana-dam-golf-course/ubolratana-dam-golf-course",
+  "source": "Hole map: TheGrint GPS/scorecard page"
+ },
+ "289": {
+  "holeMapUrl": "https://thegrint.com/golf-courses/rest-of-world/thailand/udon-golf-club-and-resort/udon-golf-club-and-resort",
+  "source": "Hole map: TheGrint GPS/scorecard page"
+ },
+ "291": {
+  "holeMapUrl": "https://www.golfcore.org/courses/windsor-park-and-golf-club/",
+  "source": "Hole map: GolfCore course page"
+ },
+ "293": {
+  "holeMapUrl": "https://thegrint.com/golf-courses/rest-of-world/thailand/wing-23-golf-club/wing-23-golf-club",
+  "source": "Hole map: TheGrint GPS/scorecard page"
+ },
+ "294": {
+  "holeMapUrl": "https://www.hole19golf.com/courses/castle-hill-country-club",
+  "source": "Hole map: Hole19 mapped course page with scorecard"
+ }
+}

@@ -1,0 +1,7 @@
+name = "thailand-golf-courses"
+pages_build_output_dir = "public"
+compatibility_date = "2026-12-23"
+[[d1_databases]]
+binding = "DB"
+database_name = "thailand-golf"
+database_id = "c7da5445-c3b6-4f17-9d75-d5d797bfbcd7"
