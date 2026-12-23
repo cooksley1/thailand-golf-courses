@@ -12,6 +12,8 @@ function band(t){return t==null?'#9ca3af':t<1500?'#22c55e':t<=2000?'#eab308':t<=
 let slopeRank={};
 function prep(){const s=DATA.courses.filter(c=>c.slope).sort((a,b)=>b.slope-a.slope);s.forEach((c,i)=>slopeRank[c.id]=i+1);slopeRank._n=s.length}
 function diffLabel(c){if(!c.slope)return'Unknown';return c.slope>=135?'Very hard':c.slope>=128?'Challenging':c.slope>=120?'Moderate':c.slope>=113?'Friendly':'Easy'}
+function seniorDeal(c){const t=String(c.senior||'').trim();return !!t&&!/^(no|none)\b/i.test(t)&&/(senior|50 years|55\+|60\+|resident)/i.test(t)&&!/(does not qualify|not eligible|not yet|do not assume)/i.test(t)}
+function valueScore(c){const t=total(c);return t==null||c.offpeak==null?null:t+c.offpeak*10} // baht + 10 baht per travel minute: cheap but hours away does not win
 function filtered(){const q=$('#q').value.toLowerCase(),reg=$('#region').value,acc=$('#access').value;
  let list=DATA.courses.filter(c=>{
   if(acc==='playable'&&!c.playable)return false;
@@ -25,11 +27,11 @@ function filtered(){const q=$('#q').value.toLowerCase(),reg=$('#region').value,a
   if($('#night').checked&&!c.nightGolf)return false;
   if($('#walkOnly').checked&&!c.walkable)return false;
   if($('#practiceOnly').checked&&!c.practiceRange)return false;
-  if($('#seniorOnly').checked&&!c.senior)return false;
+  if($('#seniorOnly').checked&&!seniorDeal(c))return false;
   if($('#favOnly').checked&&!favs[c.id])return false;
   return true});
- const metrics={cost:c=>total(c),weekendCost:c=>total(c,true),km:c=>c.km,time:c=>c.offpeak,ease:c=>c.offpeak,difficulty:c=>c.slope,rating:c=>c.rating,par:c=>c.par,holes:c=>c.holes,length:c=>c.lengthYards,senior:c=>c.senior?0:1,name:c=>c.name};
- const dirs={cost:1,weekendCost:1,km:1,time:1,ease:1,difficulty:-1,rating:-1,par:-1,holes:-1,length:-1,senior:1,name:1};
+ const metrics={value:c=>valueScore(c),cost:c=>total(c),weekendCost:c=>total(c,true),km:c=>c.km,time:c=>c.offpeak,ease:c=>c.offpeak,difficulty:c=>c.slope,easiest:c=>c.slope,rating:c=>c.rating,par:c=>c.par,holes:c=>c.holes,length:c=>c.lengthYards,senior:c=>seniorDeal(c)?0:1,name:c=>c.name};
+ const dirs={value:1,cost:1,weekendCost:1,km:1,time:1,ease:1,difficulty:-1,easiest:1,rating:-1,par:-1,holes:-1,length:-1,senior:1,name:1};
  const keys=[$('#sort1').value,$('#sort2').value,$('#sort3').value].filter(Boolean);
  list.sort((a,b)=>{for(const k of keys){const x=metrics[k](a),y=metrics[k](b);
    if(x==null&&y==null)continue; if(x==null)return 1; if(y==null)return -1;
@@ -37,18 +39,24 @@ function filtered(){const q=$('#q').value.toLowerCase(),reg=$('#region').value,a
   return a.name.localeCompare(b.name)});
  return list}
 const photoUrl=c=>/^https?:\/\//.test(c.photo||'')?c.photo:null;
-function card(c){const t=total(c),tw=total(c,true);
- return `<article class="card">${photoUrl(c)?`<img loading="lazy" src="${esc(photoUrl(c))}" alt="${esc(c.name)}" onerror="this.outerHTML='<div class=nophoto>Photo unavailable offline</div>'">${c.photoCredit?`<div class="photocredit">Photo: ${esc(c.photoCredit)}</div>`:''}`:`<div class="nophoto">No verified photo yet</div>`}
- <div class="cb"><h3>${esc(c.name)}</h3><div class="sub">${esc(c.region)}${c.province?' · '+esc(c.province):''} · ${c.playable?'Visitors can play':'Private / unconfirmed'}</div>
- <div class="grid">
- <div><b>Distance</b>${c.km!=null?c.km+' km · '+(c.offpeak??'—')+' min · '+(c.peak??'—')+' peak':'Checked, not found'}</div>
- <div><b>Par</b>${c.par??'—'} · ${c.holes??'—'} holes${c.lengthYards?' · '+c.lengthYards.toLocaleString()+' yd':''}</div>
- <div><b>${golfers()===1?'Solo total':'Total per golfer'}</b><span class="dot" style="background:${band(t)}"></span>${baht(t)} wkday · ${baht(tw)} wkend${golfers()>1&&t!=null?' · '+baht(t*golfers())+' for '+golfers():''}</div>
- <div><b>Difficulty</b>${diffLabel(c)}${c.slope?' · #'+slopeRank[c.id]+'/'+slopeRank._n+' · slope '+c.slope:''}${c.rating?' · rating '+c.rating:''}</div></div>
- <div class="chips">${c.senior?'<span class="chip">Senior 55+ deal</span>':''}${c.nightGolf?'<span class="chip">Night golf</span>':''}${c.cartMandatory?'<span class="chip">Cart compulsory</span>':c.walkable?'<span class="chip">Walkable</span>':''}${c.practiceRange?'<span class="chip">Practice range</span>':''}</div>
- <div class="row"><button onclick="detail(${c.id})">Details</button><button onclick="toggleFav(${c.id},this)">${favs[c.id]?'★ Favourite':'☆ Favourite'}</button></div>
- </div></article>`}
-function render(){const list=filtered();$('#count').textContent=list.length+' shown';
+let cmp=[];
+function card(c){const t=total(c),tw=total(c,true),n=golfers(),sd=seniorDeal(c);
+ const img=photoUrl(c)?`<img loading="lazy" src="${esc(photoUrl(c))}" alt="${esc(c.name)}" onerror="this.outerHTML='<span class=nophoto>Photo unavailable offline</span>'">`:'<span class="nophoto">No verified photo yet</span>';
+ return `<article class="card" data-id="${c.id}">
+ <button class="open" onclick="detail(${c.id})" aria-label="Open ${esc(c.name)} details">${img}
+ <span class="nm">${esc(c.name)}</span><span class="sub">${esc(c.province||c.region)} · ${esc(c.region)} · ${c.playable?'Visitors can play':'Private / access unconfirmed'}</span>
+ <span class="facts">
+ <span><b><i class="dot" style="background:${band(t)}"></i>${t==null?'No price':baht(t)}</b>${n>1?'per golfer weekday':'solo total weekday'} · wkend ${baht(tw)}</span>
+ <span><b>${c.km!=null?c.km+' km':'Distance ?'}</b>${c.offpeak!=null?c.offpeak+' min off-peak':'travel unknown'}${c.peak!=null?' · '+c.peak+' peak':''}</span>
+ <span><b>Par ${c.par??'?'}</b>${c.holes??'?'} holes${c.lengthYards?' · '+c.lengthYards.toLocaleString()+' yd':''}</span>
+ <span><b>${diffLabel(c)}</b>${c.slope?'slope '+c.slope+' · #'+slopeRank[c.id]+'/'+slopeRank._n:'slope unknown'}</span>
+ <span><b>Rating ${c.rating??'?'}</b>${c.rating?'course rating':'rating unknown'}</span>
+ <span><b>${sd?'Senior deal':'No senior deal'}</b>${sd?'55+ / resident, check proof':'none verified'}</span>
+ </span>
+ <span class="sub">${c.playable?'Access: visitors can play':'Access: private / unconfirmed'}${c.nightGolf?' · Night golf':''}${c.cartMandatory?' · Cart compulsory':c.walkable?' · Walkable':''}${c.practiceRange?' · Practice range':''}</span></button>
+ ${photoUrl(c)&&c.photoCredit?`<div class="photocredit">Photo: ${esc(c.photoCredit)}</div>`:''}
+ <div class="row"><button onclick="toggleFav(${c.id},this)">${favs[c.id]?'★ Saved':'☆ Save'}</button><button aria-pressed="${cmp.includes(c.id)}" onclick="toggleCmp(${c.id})">${cmp.includes(c.id)?'✓ Comparing':'Compare'}</button></div></article>`}
+function render(){const list=filtered();$('#count').textContent=list.length+(list.length===1?' course':' courses');syncUI();
  $('#list').innerHTML=list.slice(0,shown).map(card).join('')||'<p class="note">No courses match. Loosen filters or show all.</p>';
  $('#moreCourses').hidden=list.length<=shown; renderMap(list)}
 let mapMode='filtered', mapZoom=null, mapBounds=null;
@@ -88,7 +96,7 @@ function renderMap(list){const pts=list.filter(c=>c.lat&&c.lng), un=list.filter(
 window.zoomMap=(a,b,c,d)=>{mapZoom={la:[a,b],lo:[c,d]};render()};
 $('#mapFitFiltered').onclick=()=>{mapMode='filtered';mapZoom=null;$('#mapFitFiltered').classList.add('on');$('#mapFitThai').classList.remove('on');render()};
 $('#mapFitThai').onclick=()=>{mapMode='thai';mapZoom=null;$('#mapFitThai').classList.add('on');$('#mapFitFiltered').classList.remove('on');render()};
-window.toggleFav=(id,btn)=>{favs[id]=!favs[id];if(!favs[id])delete favs[id];store.set('favs',favs);btn.textContent=favs[id]?'★ Favourite':'☆ Favourite'};
+window.toggleFav=(id,btn)=>{favs[id]=!favs[id];if(!favs[id])delete favs[id];store.set('favs',favs);btn.textContent=favs[id]?'★ Saved':'☆ Save';if($('#favOnly').checked)render()};
 function kv(label,val){return `<div class="kv"><b>${label}</b>${val?esc(val):'Checked, not found'}</div>`}
 const FARANG_GUIDES=[[/katathong/i,'https://faranggolf.com/guide/katathong-golf-resort-and-spa-review'],
 [/royal bang pa/i,'https://faranggolf.com/guide/royal-bang-pa-in-golf-club-review'],
@@ -172,9 +180,9 @@ $('#install').onclick=async()=>{const d=$('#installHelp');if(!d.open)d.showModal
 $('#installNow').onclick=async()=>{if(!deferredInstall)return;deferredInstall.prompt();
  const r=await deferredInstall.userChoice.catch(()=>null);deferredInstall=null;$('#installNow').hidden=true;
  if(r&&r.outcome==='accepted')$('#installStatus').textContent='Installed. Open the app once online, then test in aeroplane mode.'};
-const SORT_OPTIONS=[['cost','Cost ↑'],['km','Distance ↑'],['time','Time ↑'],['ease','Easiest'],['weekendCost','Wkend cost ↑'],['difficulty','Difficulty ↓'],['rating','Rating ↓'],['par','Par ↓'],['holes','Holes ↓'],['length','Length ↓'],['senior','Senior deal'],['name','Name A–Z'],['','None']];
-['sort1','sort2','sort3'].forEach((id,i)=>{const el=$('#'+id);el.innerHTML=SORT_OPTIONS.map(([v,l])=>`<option value="${v}">${l}</option>`).join('');el.value=['cost','km','time'][i]});
-$('#sortReset').onclick=()=>{$('#sort1').value='cost';$('#sort2').value='km';$('#sort3').value='time';shown=30;render()};
+const SORT_OPTIONS=[['value','Best value'],['cost','Cost ↑'],['km','Distance ↑'],['time','Time ↑'],['ease','Easiest'],['weekendCost','Wkend cost ↑'],['difficulty','Difficulty ↓'],['rating','Rating ↓'],['par','Par ↓'],['holes','Holes ↓'],['length','Length ↓'],['senior','Senior deal'],['name','Name A–Z'],['','None']];
+['sort1','sort2','sort3'].forEach((id,i)=>{const el=$('#'+id);el.innerHTML=SORT_OPTIONS.map(([v,l])=>`<option value="${v}">${l}</option>`).join('');el.value=['value','cost','km'][i]});
+$('#sortReset').onclick=()=>{$('#sort1').value='value';$('#sort2').value='cost';$('#sort3').value='km';shown=30;render()};
 if('serviceWorker' in navigator)navigator.serviceWorker.register('/sw.js');
 fetch('/data/index.json').then(r=>r.json()).then(async meta=>{const parts=await Promise.all(Array.from({length:meta.chunks},(_,i)=>fetch('/data/courses-'+i+'.json').then(r=>r.json())));const d={...meta,courses:parts.flat()};DATA=d;prep();
  $('#sub').textContent=`${d.playable} courses you can play · ${d.count} in database incl. private · works offline`;
@@ -195,3 +203,21 @@ $('#mapZoomIn').onclick=()=>zoomBy(.55);$('#mapZoomOut').onclick=()=>zoomBy(1.8)
    mapZoom={la:[drag.b.la[0]+dla,drag.b.la[1]+dla],lo:[drag.b.lo[0]+dlo,drag.b.lo[1]+dlo]};});
  el.addEventListener('pointerup',()=>{if(drag&&mapZoom)render();drag=null});
  el.addEventListener('pointercancel',()=>drag=null);})();
+
+// Quick filters, sort presets and compare
+const BOXES=['maxcost','maxtravel','minslope','minrating','night','seniorOnly','walkOnly','practiceOnly','favOnly'];
+const isOn=e=>e.type==='checkbox'?e.checked:!!e.value;
+function syncUI(){const n=BOXES.filter(i=>isOn($('#'+i))).length+($('#region').value?1:0)+($('#access').value==='all'?1:0);
+ $('#moreBtn').textContent=n?`Filters (${n})`:'Filters';$('#clear').hidden=!n&&!$('#q').value;
+ $$('.quick button').forEach(b=>{const e=$('#'+b.dataset.q);b.setAttribute('aria-pressed',b.dataset.v?e.value===b.dataset.v:e.checked)});
+ const s=[1,2,3].map(i=>$('#sort'+i).value).join();const p=$('#preset');p.value=[...p.options].some(o=>o.value===s)?s:'';
+ $('#cmpbar').hidden=!cmp.length;$('#cmpbar span').textContent=cmp.length+' of 3 picked';$('#cmpGo').disabled=cmp.length<2}
+$$('.quick button').forEach(b=>b.onclick=()=>{const e=$('#'+b.dataset.q);if(b.dataset.v)e.value=e.value===b.dataset.v?'':b.dataset.v;else e.checked=!e.checked;shown=30;render()});
+$('#preset').onchange=e=>{e.target.value.split(',').forEach((v,i)=>$('#sort'+(i+1)).value=v);shown=30;render()};
+$('#clear').onclick=()=>{BOXES.forEach(i=>{const e=$('#'+i);if(e.type==='checkbox')e.checked=false;else e.value=''});$('#q').value=$('#region').value='';$('#access').value='playable';shown=30;render()};
+window.toggleCmp=id=>{cmp=cmp.includes(id)?cmp.filter(x=>x!==id):cmp.length<3?[...cmp,id]:cmp;render()};
+$('#cmpX').onclick=()=>{cmp=[];render()};
+$('#cmpGo').onclick=()=>{const cs=cmp.map(id=>DATA.courses.find(c=>c.id===id));
+ const rows=[['Weekday solo total',c=>baht(total(c))],['Weekend solo total',c=>baht(total(c,true))],['Distance',c=>c.km!=null?c.km+' km':'—'],['Travel / peak',c=>(c.offpeak??'—')+' / '+(c.peak??'—')+' min'],['Par / holes',c=>(c.par??'—')+' / '+(c.holes??'—')],['Length',c=>c.lengthYards?c.lengthYards.toLocaleString()+' yd':'—'],['Difficulty',c=>diffLabel(c)+(c.slope?' · slope '+c.slope+' · #'+slopeRank[c.id]+'/'+slopeRank._n:'')],['Rating',c=>c.rating??'—'],['Access',c=>c.playable?'Visitors can play':'Private / unconfirmed'],['Senior deal',c=>seniorDeal(c)?'Yes, check proof':'None verified'],['Walkable',c=>c.walkable?'Yes':'—']];
+ $('#detail').innerHTML=`<button onclick="document.querySelector('#detail').close()">Close ✕</button><h2>Compare</h2><table class="cmp"><tr><th></th>${cs.map(c=>`<th>${esc(c.name)}</th>`).join('')}</tr>${rows.map(([l,f])=>`<tr><th>${l}</th>${cs.map(c=>`<td>${esc(f(c))}</td>`).join('')}</tr>`).join('')}</table>`;
+ $('#detail').showModal()};

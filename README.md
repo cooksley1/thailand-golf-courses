@@ -7,9 +7,9 @@ This file is the recreation specification. With this repository, a developer or 
 ## Product rules
 
 - Default view: courses Glen can play only. Private and access-unconfirmed courses stay hidden until "Show all incl. private" is chosen.
-- Default golfer count: 1, labelled "1 · Solo golfer". Card and detail prices say "Solo total". Choosing 2 to 4 golfers changes labels to per-golfer plus group weekday total, and pre-fills live price checks.
-- Default sort: 1st total weekday cost low first, then distance near first, then travel time short first. The sort bar is always visible under the main controls, with a "Cost, then distance" reset button.
-- Sort metrics: total cost, weekend cost, distance, travel time, easiest to reach, difficulty hardest first, course rating high first, par high first, holes most first, length longest first, senior deal first, name A to Z, or none for 2nd and 3rd. Missing values always sort last. Final tie-break: name.
+- Default golfer count: 1, labelled "1 · Solo". Card and detail prices say solo total. Choosing 2 to 4 golfers changes labels to per-golfer plus group weekday total, and pre-fills live price checks.
+- Default sort preset: "Best value nearby", balancing cost and distance so a cheap course hours away does not win. Value score = weekday solo total in baht + 10 baht per off-peak travel minute, then cost, then distance. Presets: Best value nearby, Cheapest (cost, distance, time), Closest, Easiest to play, Best rated. The three-level custom sort stays under Filters, defaulting value, cost, distance, with a Reset button.
+- Sort metrics: best value, total cost, weekend cost, distance, travel time, easiest to reach, difficulty hardest first, course rating high first, par high first, holes most first, length longest first, senior deal first, name A to Z, or none for 2nd and 3rd. Missing values always sort last. Final tie-break: name.
 - No external caddie booking options. The only caddie-picking link is GolfLand Thailand, https://golfland.asia/login, in the Caddies tab and every course detail. Wording: choose the course, then pick your caddie from profiles with reviews and requested tip; account needed; check booking fee and total before committing.
 - No booking or payment in this app. Live checks read official sources and report; they never book.
 - Unknown data is shown as "Checked, not found", never invented. Photos are course-specific and credited, or a labelled placeholder. Never reuse another course photo and never generate a course photo.
@@ -57,20 +57,20 @@ Tokens in `public/styles.css`:
 ```
 
 - Font: system-ui stack, 16px base, line-height 1.4. No thin fonts on small text.
-- Header: sticky, background `rgba(11,61,46,.97)`, padding 8px 12px, bottom border 1px `--line`. On Map tab the header becomes static so it cannot cover pins.
-- Title 20px, 18px under 430px. Subtitle 13px `#cfe8da`: "240 courses you can play · 278 in database incl. private · works offline".
-- Controls grid: 2 columns, 6px gap. Search spans both columns. Then region, access, golfers, More filters, count.
-- Sort bar: one row, grid `auto 1fr 1fr 1fr auto`, 6px gap, 12px labels, selects 12px minimum height 38px, short option labels Cost ↑, Distance ↑, Time ↑, Reset button with full title text. Header is compact: padding 6px 10px, title 18px, subtitle 12px, controls minimum height 40px.
+- Header: static, background `rgba(11,61,46,.97)`, padding 12px. No pinned wall of dropdowns. Search, one-tap quick filters, Show first preset and Filters button only.
+- Title "Thailand golf", 18px. Subtitle 12px `#cfe8da`: "240 courses you can play · 278 in database incl. private · works offline".
+- Quick filters: one horizontal scroll row, scrollbar hidden, pill buttons Under ฿2,000, Within 60 min, Senior deal, Walkable, ★ Saved, pressed state accent. They toggle the matching Filters controls. Show first preset select plus Filters button with active count, count line with Clear filters when active.
+- Custom sort bar, inside Filters under a "Custom sort order" disclosure: 1st, then, then selects plus Reset. Short option labels Best value, Cost ↑, Distance ↑, Time ↑. Changing it sets the preset to Custom.
 - Inputs, selects, buttons: radius 10px, 1px `--line` border, background `#101a15`, padding 9px 10px, minimum height 44px. Buttons background `#14532d`, active scale 0.97 in 90ms, selected tab `--acc` background with `#06281c` text.
 - Focus visible: 3px solid `#facc15`, offset 2px.
-- Tabs: Courses, Map, Rounds, Caddies. Four equal buttons, no overflow, 14px, 13px under 430px.
+- Tabs: Courses, Map, Rounds, Caddies, fixed to the bottom near the thumb, four equal buttons, safe-area padding, body bottom padding 140px so content and the compare bar clear them.
 - Main: padding 0 12px 24px, max-width 900px, centred.
 - Card: `--card` background, 1px border, radius 14px, margin 10px 0, entrance fade and 8px rise in 250ms ease-out. Photo banner 130px high, object-fit cover. No-photo band 54px, label "No verified photo yet" or "Photo unavailable offline". Photo credit 11px muted.
-- Card body padding 10px 12px. Name 18px. Subtitle 13px muted: region, province, visitors can play or private/unconfirmed.
-- Card facts grid: 2 columns, gap 4px 12px, 14px. Labels 12px uppercase muted: Distance, Par, Solo total, Difficulty. Distance shows km, off-peak minutes, peak minutes. Par shows par, holes, yardage. Solo total shows band dot, weekday and weekend. Difficulty shows band, slope rank `#n/N`, slope, rating.
+- Whole card top is one tap target opening detail. Name 18px bold. Subtitle 13px muted: province, region, visitors can play or private/unconfirmed.
+- Card facts grid: 2 columns at phone width, 3 columns wider, gap 6px. Six facts, value 15 to 16px bold over 12px muted detail: solo total weekday with band dot and weekend total; distance km with off-peak and peak minutes; par with holes and yardage; difficulty band with slope and rank `#n/N`; course rating; senior deal yes or none verified. Below: access line, visitors can play or private/unconfirmed, plus night golf, cart compulsory or walkable, practice range. Unknown values show ? and say unknown, never invented.
 - Difficulty bands by slope: 135+ Very hard, 128+ Challenging, 120+ Moderate, 113+ Friendly, below Easy, missing Unknown. Rank is hardest slope = #1 among courses with slope.
-- Chips: 12px, pill border, padding 2px 8px. Senior 55+ deal, Night golf, Cart compulsory or Walkable, Practice range. No own-caddie chip.
-- Card actions: Details and Favourite, equal width.
+- Senior deal means a verified senior 55+ or resident offer Glen can use at 56. A note saying no senior deal found, senior tees only, or 60+ only where he does not qualify is not a deal and must not match the Senior deal filter, chip, sort or compare.
+- Card actions: Save and Compare, equal width. Pick 2 or 3 courses, compare bar sits above the bottom tabs, Compare opens a side-by-side table: weekday and weekend solo total, distance, travel and peak, par and holes, length, difficulty with slope and rank, rating, access, senior deal, walkable.
 - More filters: 2-column grid, 44px rows, checkbox 20px paired with its label. Max weekday total, max travel minutes, slope at least, rating at least, include unknown slope/rating checked by default, night golf, senior deal, walkable, practice range, favourites only.
 - Map: height 70svh, radius 14px, offline SVG Thailand outline, graticule with degree labels, 14 city labels, Phra Khanong home marker at 13.715, 100.595. Pins 16px circles, 2px white border, cost-band colour. Clusters 26px pale circles with count, tap zooms. Overlap nudging for small sets. Drag to pan, zoom in and out buttons, Fit filtered and All Thailand toggle. Courses without coordinates are named under the map with detail buttons, never silently dropped and never given guessed coordinates.
 - Dialog: radius 16px, width min(94vw, 720px), max-height 92svh, padding 16px, backdrop rgba(0,0,0,.7). Long URLs wrap anywhere.
@@ -81,7 +81,7 @@ Tokens in `public/styles.css`:
 
 - Load: fetch `data/index.json`, fetch all chunks in parallel, compute slope ranks, fill region select, render list and map, sync offline queue. Failure message tells the user to reconnect once to cache data.
 - Search matches name, region and province. Region filter exact. Access default playable. Max cost uses weekday solo total. Slope and rating minimums honour include-unknown. Travel maximum uses off-peak minutes.
-- List shows 30 cards, "Show more" adds 30. Any control change resets to 30. Count reads "n shown". Empty state: "No courses match. Loosen filters or show all."
+- List shows 30 cards, "Show more" adds 30. Any control change resets to 30. Count reads "n courses". Empty state: "No courses match. Loosen filters or show all."
 - Favourites persist in `localStorage` under `favs`. Queue persists under `queue`.
 - Detail dialog: photo and credit, distance, course facts, solo totals, review, Farang Golf guide link for Katathong, Royal Bang Pa In, Alpine, Laem Chabang and Nikanti, access, price basis, senior/expat note, difficulty, caddie rule, GolfLand pick-your-caddie link, facilities, policies, transport, designer/opened, signature holes, stay nearby, official website, booking, directory, hole map, flyover, directions, phone, layout and scorecard section, live price check form, research button, checked-not-found fields, sources checked.
 - Live price check form: date required, time default 09:00, golfers default from the golfers control (solo by default), golfer type senior 55+ expat, visitor or Thai resident, cart and caddy checked. Result states status, note, checked time, source link and total per player. Availability is never claimed without a club tee sheet.
@@ -91,7 +91,7 @@ Tokens in `public/styles.css`:
 
 ## Offline
 
-- Service worker cache `thai-golf-v7`, image cache `thai-golf-v7-img`. Bump the version on every deploy that changes shell or data.
+- Service worker cache `thai-golf-v9`, image cache `thai-golf-v9-img`. Bump the version on every deploy that changes shell or data.
 - Install precaches `/`, `/index.html`, `/styles.css`, `/app.js`, `/manifest.webmanifest`, `/icon.svg`, `/data/index.json`, then every course chunk.
 - App shell is network-first with cache fallback, so fixes land at once. Course data is cache-first, refreshed in background. Photos are cache-first after first view. API requests are never cached by the service worker.
 - Offline: search, filters, sort, cards, detail and map work from cache. Posts, rounds, joins, price checks and research queue and sync through `/api/sync` on reconnect. Header pill and footer show online or offline and queued count.
@@ -100,6 +100,6 @@ Tokens in `public/styles.css`:
 
 - Free Cloudflare Pages project `thailand-golf-courses`, production branch `main`, D1 binding `DB`. Nothing paid.
 - `deploy-one-batch.mjs` deploys `public/` in one Cloudflare execute call: it hashes every asset the Pages way (Blake3 of base64 plus extension, first 32 hex chars), embeds gzip assets, then checks missing hashes and deploys only missing assets in one batch run. Two approvals maximum, not one per file.
-- Before deploying: `node --check public/app.js`, bump service worker version if shell or data changed, confirm no secrets in the repo, confirm sort defaults cost then distance then time, golfers default solo, and no external caddie links except GolfLand.
+- Before deploying: `node --check public/app.js`, bump service worker version if shell or data changed, confirm no secrets in the repo, confirm sort default is Best value nearby (value, cost, distance), golfers default solo, and no external caddie links except GolfLand.
 - After deploying: verify the production URL returns the new title, then step through at 412px: cards, sort change, golfers change, map pins and cluster zoom, detail with GolfLand link, Caddies tab, install panel, offline reload. Report photo and hole-map coverage honestly; do not claim complete coverage.
-- GitHub: private repository `cooksley1/thailand-golf-courses`. Source of truth for code, data and this specification. PNG icons are binary and may be absent from a text snapshot push; `public/icon.svg` is the text icon source, regenerate PNGs from it if missing.
+- GitHub: public repository `cooksley1/thailand-golf-courses`. Source of truth for code, data and this specification. PNG icons are binary and may be absent from a text snapshot push; `public/icon.svg` is the text icon source, regenerate PNGs from it if missing.

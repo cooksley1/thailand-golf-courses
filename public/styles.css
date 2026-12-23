@@ -71,3 +71,24 @@ header{padding:6px 10px}h1{font-size:18px}header p{font-size:12px}
 .sortbar #sortReset{grid-column:auto;min-height:38px;padding:6px 8px}
 .sorttitle{padding-bottom:10px}
 @media (max-width:430px){.sortbar{grid-template-columns:auto 1fr 1fr 1fr auto}.sortbar label:last-of-type{grid-column:auto}.sortbar #sortReset{grid-column:auto}}
+
+/* UX refresh */
+header{position:static;padding:12px}header #q{width:100%;margin-top:8px}
+.quick{display:flex;gap:6px;overflow-x:auto;padding:8px 0}.quick button{white-space:nowrap;border-radius:99px;background:#101a15}
+button[aria-pressed=true],.quick button[aria-pressed=true]{background:var(--acc);color:#06281c;font-weight:700}
+.bar,.status,.pair{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.bar label{flex:1}.status{justify-content:space-between;font-size:14px;margin-top:6px}
+body nav#tabs{position:fixed;top:auto;bottom:0;left:0;right:0;z-index:6;background:var(--card);border-top:1px solid var(--line);padding:6px 8px calc(6px + env(safe-area-inset-bottom))}
+body{padding-bottom:140px}
+.card .open{display:block;width:100%;text-align:left;background:none;border:0;border-radius:0;padding:0 12px 8px}
+.card .open img{width:calc(100% + 24px);margin:0 -12px}.card .open>span{display:block;margin-top:4px}.card .nm{font-size:18px;font-weight:700;padding-top:4px}
+.card .open .facts{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px;margin:8px 0;font-size:12px;color:var(--mut)}.facts b{display:block;font-size:16px;color:var(--ink)}
+.card>.row{padding:0 12px 10px}.card>.row button{background:#101a15}.card>.row button[aria-pressed=true]{background:var(--acc)}
+#cmpbar{position:fixed;left:8px;right:8px;bottom:calc(68px + env(safe-area-inset-bottom));z-index:6;display:flex;gap:8px;align-items:center;background:var(--card);border:1px solid var(--acc);border-radius:14px;padding:8px 12px}#cmpbar span{flex:1}#cmpbar[hidden]{display:none}
+button:disabled{opacity:.45}.cmp{width:100%;border-collapse:collapse;font-size:13px;table-layout:fixed}.cmp th,.cmp td{border-bottom:1px solid var(--line);padding:6px 3px;text-align:left;vertical-align:top;overflow-wrap:anywhere}
+.card .open,.card .open span{white-space:normal;min-width:0;overflow-wrap:anywhere}.card{min-width:0}
+
+/* Card data completeness */
+.card .open .nophoto{display:flex;height:54px;margin:0 -12px;align-items:center;justify-content:center;color:var(--mut);background:linear-gradient(135deg,#123527,#1b2f24);font-size:13px}
+.card .open .facts{grid-template-columns:1fr 1fr 1fr}
+@media (max-width:430px){.card .open .facts{grid-template-columns:1fr 1fr}.facts b{font-size:15px}}
+.quick{scrollbar-width:none}.quick::-webkit-scrollbar{display:none}

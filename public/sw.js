@@ -1,4 +1,4 @@
-const V='thai-golf-v7';const CORE=['/','/index.html','/styles.css','/app.js','/manifest.webmanifest','/icon.svg','/data/index.json'];
+const V='thai-golf-v9';const CORE=['/','/index.html','/styles.css','/app.js','/manifest.webmanifest','/icon.svg','/data/index.json'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(V).then(c=>c.addAll(CORE).then(()=>fetch('/data/index.json').then(r=>r.json()).then(m=>c.addAll(Array.from({length:m.chunks},(_,i)=>'/data/courses-'+i+'.json'))))).then(()=>self.skipWaiting()))});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==V&&k!==V+'-img').map(k=>caches.delete(k)))).then(()=>self.clients.claim()))});
 self.addEventListener('fetch',e=>{const u=new URL(e.request.url);

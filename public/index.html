@@ -1,20 +1,12 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Thailand Golf Courses, from Phra Khanong</title><meta name="description" content="Searchable Thailand golf database: playable courses, total cost, difficulty, senior expat deals, caddies, live price checks and rounds. Works offline.">
-<meta name="theme-color" content="#0b3d2e"><meta property="og:title" content="Thailand Golf Courses, from Phra Khanong"><meta property="og:description" content="Playable Thailand courses sorted by solo total cost, then distance. Works offline."><meta property="og:type" content="website"><meta property="og:image" content="/icon-512.png"><meta name="twitter:card" content="summary"><link rel="manifest" href="/manifest.webmanifest"><link rel="icon" href="/icon-192.png"><link rel="apple-touch-icon" href="/icon-192.png">
+<meta name="theme-color" content="#0b3d2e"><meta property="og:title" content="Thailand Golf Courses, from Phra Khanong"><meta property="og:description" content="Playable Thailand courses sorted by best value nearby, balancing solo total cost and travel time. Works offline."><meta property="og:type" content="website"><meta property="og:image" content="/icon-512.png"><meta name="twitter:card" content="summary"><link rel="manifest" href="/manifest.webmanifest"><link rel="icon" href="/icon-192.png"><link rel="apple-touch-icon" href="/icon-192.png">
 <link rel="stylesheet" href="/styles.css"></head><body>
-<header><div class="hrow"><div><h1>Thailand golf, from Phra Khanong</h1><p id="sub">Loading courses…</p></div>
-<div class="hbtns"><span id="net" class="pill">Online</span><button id="install">Install / offline</button></div></div>
-<div class="controls"><input id="q" type="search" placeholder="Search course, region, province…" aria-label="Search">
-<select id="region" aria-label="Region"><option value="">All regions</option></select>
-<select id="access" aria-label="Access"><option value="playable">Courses I can play</option><option value="all">Show all incl. private</option></select>
-<label class="golfers">Golfers <select id="golfers" aria-label="Number of golfers"><option value="1" selected>1 · Solo</option><option value="2">2 golfers</option><option value="3">3 golfers</option><option value="4">4 golfers</option></select></label>
-<button id="moreBtn" aria-expanded="false">More filters</button><span id="count"></span></div>
-<div class="sortbar" aria-label="Sort courses"><span class="sorttitle">Sort</span>
-<label>1st <select id="sort1" aria-label="Sort first by"></select></label>
-<label>then <select id="sort2" aria-label="Then sort by"></select></label>
-<label>then <select id="sort3" aria-label="Then sort by third"></select></label>
-<button id="sortReset" type="button" title="Reset sort to cost, then distance, then travel time">Reset</button></div>
-<div id="more" hidden>
+<header><h1>Thailand golf</h1><p id="sub">Loading courses…</p>
+<input id="q" type="search" placeholder="Search course or province" aria-label="Search">
+<div class="quick" aria-label="Quick filters"><button data-q="maxcost" data-v="2000">Under ฿2,000</button><button data-q="maxtravel" data-v="60">Within 60 min</button><button data-q="seniorOnly">Senior deal</button><button data-q="walkOnly">Walkable</button><button data-q="favOnly">★ Saved</button></div>
+<div class="bar"><label>Show first <select id="preset"><option value="value,cost,km" selected>Best value nearby</option><option value="cost,km,time">Cheapest</option><option value="time,cost,">Closest</option><option value="easiest,cost,time">Easiest to play</option><option value="rating,cost,time">Best rated</option><option value="" hidden>Custom</option></select></label><button id="moreBtn" aria-expanded="false">Filters</button></div>
+<div id="more" hidden><div class="pair"><select id="region" aria-label="Region"><option value="">All regions</option></select><select id="access" aria-label="Access"><option value="playable">Courses I can play</option><option value="all">Show all incl. private</option></select><label>Golfers <select id="golfers" aria-label="Number of golfers"><option value="1" selected>1 · Solo</option><option value="2">2 golfers</option><option value="3">3 golfers</option><option value="4">4 golfers</option></select></label></div>
 <label class="num">Max weekday total ฿ <input id="maxcost" type="number" inputmode="numeric" placeholder="2500"></label>
 <label class="num">Max travel min <input id="maxtravel" type="number" inputmode="numeric" placeholder="60"></label>
 <label class="num">Slope at least <input id="minslope" type="number" inputmode="numeric" placeholder="120"></label>
@@ -25,7 +17,12 @@
 <label class="chk"><input id="walkOnly" type="checkbox"> Walkable</label>
 <label class="chk"><input id="practiceOnly" type="checkbox"> Practice range</label>
 <label class="chk"><input id="favOnly" type="checkbox"> Favourites only</label>
-</div></header>
+<details><summary>Custom sort order</summary><div class="sortbar" aria-label="Sort courses"><span class="sorttitle">Sort</span>
+<label>1st <select id="sort1" aria-label="Sort first by"></select></label>
+<label>then <select id="sort2" aria-label="Then sort by"></select></label>
+<label>then <select id="sort3" aria-label="Then sort by third"></select></label>
+<button id="sortReset" type="button" title="Reset sort to cost, then distance, then travel time">Reset</button></div></details></div>
+<div class="status"><span id="count"></span><button id="clear" hidden>Clear filters</button></div></header>
 <nav id="tabs"><button data-tab="courses" class="on">Courses</button><button data-tab="map">Map</button><button data-tab="rounds">Rounds</button><button data-tab="caddies">Caddies</button></nav>
 <main>
 <section id="tab-courses"><div id="list"></div><button id="moreCourses">Show more</button></section>
@@ -43,7 +40,8 @@
 <p><a class="biglink" href="https://golfland.asia/login" target="_blank" rel="noopener">Pick a caddie on GolfLand ↗</a></p></div>
 <p class="note">No other external caddie booking options are shown. If GolfLand has no caddie for your course, take the club caddie on arrival.</p></section>
 </main>
-<footer><p id="syncStatus"></p><p>Free site on Cloudflare Pages + Functions + D1. Course data is cached on your phone for offline use; posts, rounds and checks sync when you are back online. Prices checked 23 Dec 2026 unless a later live check is shown. Always confirm senior/expat eligibility and total before booking. No booking or payment happens here.</p></footer>
+<footer><p><span id="net" class="pill">Online</span> <button id="install">Install / offline help</button></p><p id="syncStatus"></p><p>Free site on Cloudflare Pages + Functions + D1. Course data is cached on your phone for offline use; posts, rounds and checks sync when you are back online. Prices checked 23 Dec 2026 unless a later live check is shown. Always confirm senior/expat eligibility and total before booking. No booking or payment happens here.</p></footer>
+<div id="cmpbar" hidden><span></span><button id="cmpGo">Compare</button><button id="cmpX">Clear</button></div>
 <dialog id="detail"></dialog>
 <dialog id="installHelp"><button onclick="document.querySelector('#installHelp').close()" style="float:right">Close ✕</button>
 <h2>Install and use offline</h2><p id="installStatus" class="note">Checking offline cache…</p><p><button id="installNow" hidden>Install now</button></p>
