@@ -4,14 +4,15 @@
 <link rel="stylesheet" href="/styles.css"></head><body>
 <header><h1>Thailand golf</h1><p id="sub">Loading courses…</p>
 <input id="q" type="search" placeholder="Search course or province" aria-label="Search">
-<div class="quick" aria-label="Quick filters"><button data-q="maxcost" data-v="2000">Under ฿2,000</button><button data-q="maxtravel" data-v="60">Within 60 min</button><button data-q="seniorOnly">Senior deal</button><button data-q="walkOnly">Walkable</button><button data-q="favOnly">★ Saved</button></div>
+<div class="quick" aria-label="Quick filters"><button data-q="maxcost" data-v="2000">Under ฿2,000</button><button data-q="maxtravel" data-v="60">Within 60 min</button><button data-q="foreignerOnly">Foreigners confirmed</button><button data-q="seniorOnly">Senior deal</button><button data-q="walkOnly">Walkable</button><button data-q="favOnly">★ Saved</button></div>
 <div class="bar"><label>Show first <select id="preset"><option value="value,cost,km" selected>Best value nearby</option><option value="cost,km,time">Cheapest</option><option value="time,cost,">Closest</option><option value="easiest,cost,time">Easiest to play</option><option value="rating,cost,time">Best rated</option><option value="" hidden>Custom</option></select></label><button id="moreBtn" aria-expanded="false">Filters</button></div>
-<div id="more" hidden><div class="pair"><select id="region" aria-label="Region"><option value="">All regions</option></select><select id="access" aria-label="Access"><option value="playable">Courses I can play</option><option value="all">Show all incl. private</option></select><label>Golfers <select id="golfers" aria-label="Number of golfers"><option value="1" selected>1 · Solo</option><option value="2">2 golfers</option><option value="3">3 golfers</option><option value="4">4 golfers</option></select></label></div>
+<div id="more" hidden><div class="pair"><select id="region" aria-label="Region"><option value="">All regions</option></select><select id="access" aria-label="Access"><option value="playable">Courses I can play</option><option value="confirmed">Foreigners confirmed only</option><option value="unknown">Foreigner access unknown</option><option value="all">Show all incl. private / Thai-only</option></select><label>Golfers <select id="golfers" aria-label="Number of golfers"><option value="1" selected>1 · Solo</option><option value="2">2 golfers</option><option value="3">3 golfers</option><option value="4">4 golfers</option></select></label></div>
 <label class="num">Max weekday total ฿ <input id="maxcost" type="number" inputmode="numeric" placeholder="2500"></label>
 <label class="num">Max travel min <input id="maxtravel" type="number" inputmode="numeric" placeholder="60"></label>
 <label class="num">Slope at least <input id="minslope" type="number" inputmode="numeric" placeholder="120"></label>
 <label class="num">Rating at least <input id="minrating" type="number" inputmode="decimal" step="0.1" placeholder="70"></label>
 <label class="chk"><input id="inclUnknown" type="checkbox" checked> Include unknown slope/rating</label>
+<label class="chk"><input id="foreignerOnly" type="checkbox"> Foreigners confirmed can play</label>
 <label class="chk"><input id="night" type="checkbox"> Night golf</label>
 <label class="chk"><input id="seniorOnly" type="checkbox"> Senior 55+ deal</label>
 <label class="chk"><input id="walkOnly" type="checkbox"> Walkable</label>

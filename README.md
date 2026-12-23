@@ -6,7 +6,7 @@ This file is the recreation specification. With this repository, a developer or 
 
 ## Product rules
 
-- Default view: courses Glen can play only. Private and access-unconfirmed courses stay hidden until "Show all incl. private" is chosen.
+- Default view: courses Glen can play only (239). Kantarat is Thai nationals only and excluded by default. Private/closed stay hidden until "Show all incl. private / Thai-only". Foreigner access is labelled on every card: confirmed (214), not confirmed phone first (36), Thai-only (1, Kantarat), no visitor access (27). Quick filter and Filters checkbox "Foreigners confirmed", plus Access select confirmed-only / unknown-only. Military/state courses were checked individually 23 Dec 2026; Sattahip base courses are unknown after a Dec 2025 foreigner closure report despite historical foreigner play.
 - Default golfer count: 1, labelled "1 · Solo". Card and detail prices say solo total. Choosing 2 to 4 golfers changes labels to per-golfer plus group weekday total, and pre-fills live price checks.
 - Default sort preset: "Best value nearby", balancing cost and distance so a cheap course hours away does not win. Value score = weekday solo total in baht + 10 baht per off-peak travel minute, then cost, then distance. Presets: Best value nearby, Cheapest (cost, distance, time), Closest, Easiest to play, Best rated. The three-level custom sort stays under Filters, defaulting value, cost, distance, with a Reset button.
 - Sort metrics: best value, total cost, weekend cost, distance, travel time, easiest to reach, difficulty hardest first, course rating high first, par high first, holes most first, length longest first, senior deal first, name A to Z, or none for 2nd and 3rd. Missing values always sort last. Final tie-break: name.
@@ -35,9 +35,9 @@ This file is the recreation specification. With this repository, a developer or 
 
 ## Data
 
-- `public/data/index.json`: `{generated, count, playable, chunks, checks}`. Current data: generated 2026-12-23, 278 courses, 240 playable, 27 chunks.
+- `public/data/index.json`: `{generated, count, playable, chunks, checks}`. Current data: generated 2026-12-23, 278 courses, 239 playable, 27 chunks.
 - `public/data/courses-0.json` to `courses-26.json`: arrays of course objects, fetched in parallel and flattened. Chunking keeps each file small and cacheable.
-- Course fields: `id`, `slug`, `name`, `region`, `province`, `playable`, `access`, `detail`, `style`, `review`, `lat`, `lng`, `km`, `offpeak`, `peak`, `ease`, `transportCost`, `transportNote`, `holes`, `par`, `lengthYards`, `slope`, `rating`, `difficulty`, `designer`, `opened`, `signatureHoles`, `layoutNote`, `scorecard`, `holeMapUrl`, `flyoverUrl`, `photo`, `photoCredit`, `photoLicence`, `photoSource`, `priceLow`, `priceHigh`, `caddieFee`, `cartFee`, `allInclusive`, `priceBasis`, `priceChecked`, `senior`, `residentNote`, `caddyRequired`, `facilities`, `policies`, `nightGolf`, `walkable`, `cartMandatory`, `practiceRange`, `stayNote`, `website`, `bookingUrl`, `directoryUrl`, `phone`, `sources`, `sourcesChecked`, `notFound`, `lastChecked`, `researchedAt`.
+- Course fields: `id`, `slug`, `name`, `region`, `province`, `playable`, `foreignerAccess` (confirmed/unknown/thai_only/no), `foreignerNote`, `foreignerChecked`, `access`, `detail`, `style`, `review`, `lat`, `lng`, `km`, `offpeak`, `peak`, `ease`, `transportCost`, `transportNote`, `holes`, `par`, `lengthYards`, `slope`, `rating`, `difficulty`, `designer`, `opened`, `signatureHoles`, `layoutNote`, `scorecard`, `holeMapUrl`, `flyoverUrl`, `photo`, `photoCredit`, `photoLicence`, `photoSource`, `priceLow`, `priceHigh`, `caddieFee`, `cartFee`, `allInclusive`, `priceBasis`, `priceChecked`, `senior`, `residentNote`, `caddyRequired`, `facilities`, `policies`, `nightGolf`, `walkable`, `cartMandatory`, `practiceRange`, `stayNote`, `website`, `bookingUrl`, `directoryUrl`, `phone`, `sources`, `sourcesChecked`, `notFound`, `lastChecked`, `researchedAt`.
 - Legacy fields may exist in data (`externalCaddy`, `externalCaddyRules`, `caddyBookingUrl`, `caddyPolicyChecked`, `caddyPolicySource`) but must not be displayed. External caddie options were removed by Glen on 23 Dec 2026.
 - Coverage at export: hole maps 255 of 278, scorecards 265 of 278, slope 182, rating 181, coordinates 262, weekday price 206, weekend price 203. Photo field present on 91 records, 89 verified course-specific with credit. Do not claim full photo coverage.
 - `notFound` is a JSON string mapping field name to what was checked and not found. Detail shows it in a collapsed "Checked, not found (n fields)" section.
@@ -91,7 +91,7 @@ Tokens in `public/styles.css`:
 
 ## Offline
 
-- Service worker cache `thai-golf-v9`, image cache `thai-golf-v9-img`. Bump the version on every deploy that changes shell or data.
+- Service worker cache `thai-golf-v10`, image cache `thai-golf-v10-img`. Bump the version on every deploy that changes shell or data.
 - Install precaches `/`, `/index.html`, `/styles.css`, `/app.js`, `/manifest.webmanifest`, `/icon.svg`, `/data/index.json`, then every course chunk.
 - App shell is network-first with cache fallback, so fixes land at once. Course data is cache-first, refreshed in background. Photos are cache-first after first view. API requests are never cached by the service worker.
 - Offline: search, filters, sort, cards, detail and map work from cache. Posts, rounds, joins, price checks and research queue and sync through `/api/sync` on reconnect. Header pill and footer show online or offline and queued count.
