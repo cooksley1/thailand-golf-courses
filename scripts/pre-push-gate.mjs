@@ -192,6 +192,12 @@ if (pkg) {
   if (has('scripts/build-assets.mjs')) run('build assets', 'node', ['scripts/build-assets.mjs']);
 }
 
+// UI/UX enforcement (25 Dec 2026): selected states, duplicate inputs,
+// em dashes, focus ring, sideways scroll, motion tokens, ratcheted
+// baseline, plus checklist evidence for UI-changing commits.
+if (has('scripts/ui-ux-check.mjs')) run('ui/ux enforcement', 'node', ['scripts/ui-ux-check.mjs']);
+else fail('ui/ux enforcement', 'scripts/ui-ux-check.mjs missing. Install canonical checker, write baseline, commit census and checklist.');
+
 // Edge functions: changed functions must compile. Unknown change list fails.
 if (has('supabase/functions')) {
   const touched = changed.filter((f) => f.startsWith('supabase/functions/'));
