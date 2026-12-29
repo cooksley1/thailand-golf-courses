@@ -5,10 +5,10 @@ UI-changing commit. The pre-push gate fails UI commits without it.
 
 ## This change
 
-- Date:
-- Commit scope:
-- Census regenerated: yes/no (docs/ui-ux-census.md)
-- Checker counts before/after:
+- Date: 2026-12-29 foreigner recheck, photo gap label
+- Commit scope: data index, ACDC playable chunk, app.js photo label, sw v11, README, enrich script
+- Census regenerated: no, no control change
+- Checker counts before/after: selected-aria 1 / 1
 
 ## Step-through, about 412px, logged in, light and dark
 

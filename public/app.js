@@ -45,7 +45,7 @@ function filtered(){const q=$('#q').value.toLowerCase(),reg=$('#region').value,a
 const photoUrl=c=>/^https?:\/\//.test(c.photo||'')?c.photo:null;
 let cmp=[];
 function card(c){const t=total(c),tw=total(c,true),n=golfers(),sd=seniorDeal(c);
- const img=photoUrl(c)?`<img loading="lazy" src="${esc(photoUrl(c))}" alt="${esc(c.name)}" onerror="this.outerHTML='<span class=nophoto>Photo unavailable offline</span>'">`:'<span class="nophoto">No verified photo yet</span>';
+ const img=photoUrl(c)?`<img loading="lazy" src="${esc(photoUrl(c))}" alt="${esc(c.name)}" onerror="this.outerHTML='<span class=nophoto>Photo unavailable offline</span>'">`:'<span class="nophoto">Photo checked, not found</span>';
  return `<article class="card" data-id="${c.id}">
  <button class="open" onclick="detail(${c.id})" aria-label="Open ${esc(c.name)} details">${img}
  <span class="nm">${esc(c.name)}</span><span class="sub">${esc(c.province||c.region)} · ${esc(c.region)} · ${foreignerLabel(c)}</span>
