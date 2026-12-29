@@ -1,9 +1,9 @@
-:root{--bg:#0e1512;--card:#18211c;--ink:#f2f5f3;--mut:#a9b8ae;--acc:#34d399;--line:#2a3830;--press:90ms;--enter:250ms cubic-bezier(0,0,.2,1)}
+:root{--bg:#0e1512;--card:#18211c;--panel:#101a15;--header:#0b3d2e;--onheader:#cfe8da;--ink:#f2f5f3;--mut:#a9b8ae;--acc:#34d399;--line:#2a3830;--press:90ms;--enter:250ms cubic-bezier(0,0,.2,1)}
 *{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--ink);font-size:16px;line-height:1.4}
-header{position:sticky;top:0;z-index:5;background:rgba(11,61,46,.97);padding:8px 12px;border-bottom:1px solid var(--line)}
-.hrow{display:flex;justify-content:space-between;gap:8px;align-items:start}h1{font-size:20px;margin:0}header p{margin:2px 0;font-size:13px;color:#cfe8da}
+header{position:sticky;top:0;z-index:5;background:var(--header);padding:8px 12px;border-bottom:1px solid var(--line)}
+.hrow{display:flex;justify-content:space-between;gap:8px;align-items:start}h1{font-size:20px;margin:0}header p{margin:2px 0;font-size:13px;color:var(--onheader)}
 .pill{font-size:12px;border:1px solid #ffffff55;border-radius:99px;padding:2px 8px}.hbtns{display:flex;gap:6px;align-items:center}
-button,input,select,textarea{font:inherit;border-radius:10px;border:1px solid var(--line);background:#101a15;color:var(--ink);padding:9px 10px;min-height:44px}
+button,input,select,textarea{font:inherit;border-radius:10px;border:1px solid var(--line);background:var(--panel);color:var(--ink);padding:9px 10px;min-height:44px}
 button{background:#14532d;cursor:pointer;transition:transform var(--press),opacity var(--press)}button:active{transform:scale(.97)}button.on{background:var(--acc);color:#06281c;font-weight:700}
 .controls{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:6px}.controls #q{grid-column:1/-1}
 #more{display:flex;flex-wrap:wrap;gap:10px;padding:8px 0;font-size:14px}#more input[type=number]{width:90px;min-height:36px;padding:4px 8px}
@@ -41,7 +41,7 @@ select{min-width:0;text-overflow:ellipsis}
 body.mapmode header{position:static}
 .maptools{margin:6px 0}.maptools button{flex:1}
 #map svg{position:absolute;inset:0;width:100%;height:100%}
-.citylabel{position:absolute;transform:translate(-50%,-50%);font-size:11px;color:#cfe8da;text-shadow:0 1px 3px #000;pointer-events:none;white-space:nowrap;z-index:1}
+.citylabel{position:absolute;transform:translate(-50%,-50%);font-size:11px;color:var(--onheader);text-shadow:0 1px 3px #000;pointer-events:none;white-space:nowrap;z-index:1}
 .pin{z-index:2}.pin.cluster{width:26px;height:26px;font-size:12px;font-weight:700;color:#06281c}
 #unmapped{margin:8px 0;font-size:14px}#unmapped button{margin:3px 3px 0 0;min-height:36px;padding:5px 9px}
 a,.kv,dialog p,dialog li{overflow-wrap:anywhere}
@@ -49,13 +49,13 @@ dialog pre{white-space:pre-wrap;overflow-wrap:anywhere}
 #install{white-space:nowrap}
 @media (max-width:430px){h1{font-size:18px}nav button{font-size:13px}}
 
-.scorecard{background:#101a15;border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:8px 0;overflow-wrap:anywhere}
+.scorecard{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:8px 0;overflow-wrap:anywhere}
 .scorecard li{margin:4px 0}.holemap{width:100%;border-radius:12px;margin:8px 0}
 #map{touch-action:pan-y;cursor:grab}.maptools button{flex:1}.maptools #mapZoomIn,.maptools #mapZoomOut{flex:0 0 52px;font-size:20px}
 .photocredit{font-size:11px;color:var(--mut);padding:2px 12px 0}
 
 /* Visible multi-sort, solo default, design requirements */
-.sortbar{display:grid;grid-template-columns:auto 1fr 1fr 1fr;gap:6px;align-items:end;margin-top:6px;font-size:12px;color:#cfe8da}
+.sortbar{display:grid;grid-template-columns:auto 1fr 1fr 1fr;gap:6px;align-items:end;margin-top:6px;font-size:12px;color:var(--onheader)}
 .sortbar label{display:grid;gap:2px;min-width:0}.sortbar select{width:100%;min-width:0;padding:7px 6px;font-size:13px}
 .sorttitle{font-weight:700;padding-bottom:12px}.sortbar #sortReset{grid-column:1/-1;min-height:36px;padding:6px 10px;white-space:nowrap}
 .golfers{display:flex;align-items:center;gap:6px;min-width:0}.golfers select{flex:1;min-width:0}
@@ -74,7 +74,7 @@ header{padding:6px 10px}h1{font-size:18px}header p{font-size:12px}
 
 /* UX refresh */
 header{position:static;padding:12px}header #q{width:100%;margin-top:8px}
-.quick{display:flex;gap:6px;overflow-x:auto;padding:8px 0}.quick button{white-space:nowrap;border-radius:99px;background:#101a15}
+.quick{display:flex;gap:6px;overflow-x:auto;padding:8px 0}.quick button{white-space:nowrap;border-radius:99px;background:var(--panel)}
 button[aria-pressed=true],.quick button[aria-pressed=true]{background:var(--acc);color:#06281c;font-weight:700}
 .bar,.status,.pair{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.bar label{flex:1}.status{justify-content:space-between;font-size:14px;margin-top:6px}
 body nav#tabs{position:fixed;top:auto;bottom:0;left:0;right:0;z-index:6;background:var(--card);border-top:1px solid var(--line);padding:6px 8px calc(6px + env(safe-area-inset-bottom))}
@@ -82,7 +82,7 @@ body{padding-bottom:140px}
 .card .open{display:block;width:100%;text-align:left;background:none;border:0;border-radius:0;padding:0 12px 8px}
 .card .open img{width:calc(100% + 24px);margin:0 -12px}.card .open>span{display:block;margin-top:4px}.card .nm{font-size:18px;font-weight:700;padding-top:4px}
 .card .open .facts{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px;margin:8px 0;font-size:12px;color:var(--mut)}.facts b{display:block;font-size:16px;color:var(--ink)}
-.card>.row{padding:0 12px 10px}.card>.row button{background:#101a15}.card>.row button[aria-pressed=true]{background:var(--acc)}
+.card>.row{padding:0 12px 10px}.card>.row button{background:var(--panel)}.card>.row button[aria-pressed=true]{background:var(--acc)}
 #cmpbar{position:fixed;left:8px;right:8px;bottom:calc(68px + env(safe-area-inset-bottom));z-index:6;display:flex;gap:8px;align-items:center;background:var(--card);border:1px solid var(--acc);border-radius:14px;padding:8px 12px}#cmpbar span{flex:1}#cmpbar[hidden]{display:none}
 button:disabled{opacity:.45}.cmp{width:100%;border-collapse:collapse;font-size:13px;table-layout:fixed}.cmp th,.cmp td{border-bottom:1px solid var(--line);padding:6px 3px;text-align:left;vertical-align:top;overflow-wrap:anywhere}
 .card .open,.card .open span{white-space:normal;min-width:0;overflow-wrap:anywhere}.card{min-width:0}
@@ -92,3 +92,35 @@ button:disabled{opacity:.45}.cmp{width:100%;border-collapse:collapse;font-size:1
 .card .open .facts{grid-template-columns:1fr 1fr 1fr}
 @media (max-width:430px){.card .open .facts{grid-template-columns:1fr 1fr}.facts b{font-size:15px}}
 .quick{scrollbar-width:none}.quick::-webkit-scrollbar{display:none}
+
+/* 29 Dec phone defects: stacked filters, dialog heading, light theme */
+html[data-theme=light]{--bg:#f4f7f4;--card:#ffffff;--panel:#eef4ef;--header:#0b3d2e;--onheader:#e6f4ec;--ink:#14231a;--mut:#4c5f53;--acc:#047857;--line:#c9d8cd}
+html[data-theme=light] button{background:#dcefe2;color:var(--ink)}
+html[data-theme=light] button.on,html[data-theme=light] button[aria-pressed=true]{background:var(--acc);color:#ffffff}
+html[data-theme=light] .quick button,html[data-theme=light] .card>.row button{background:var(--panel)}
+html[data-theme=light] .chip{color:var(--ink)}
+html[data-theme=light] .nophoto,html[data-theme=light] .card .open .nophoto{background:linear-gradient(135deg,#dcefe2,#eef4ef)}
+html[data-theme=light] #map{background:linear-gradient(#e3f0e7,#eef4ef)}
+html[data-theme=light] .citylabel{color:#14532d;text-shadow:0 1px 3px #fff}
+header{color:var(--onheader)}header input,header select{color:var(--ink)}
+#themeBtn{flex:none;min-height:40px;padding:7px 10px}
+#more>*{min-width:0}
+#more details{grid-column:1/-1;min-width:0}
+.pair>*{min-width:0}
+.dialog-close{float:right;margin:0 0 8px 12px}
+.dialog-title{padding-right:8px;overflow-wrap:anywhere}
+@media (max-width:560px){
+ #more{grid-template-columns:1fr}
+ #more label{min-width:0;overflow-wrap:anywhere}
+ #more label.num{gap:12px}
+ #more label.num input{flex:none}
+ .pair{flex-direction:column;align-items:stretch}
+ .pair select,.pair label{width:100%}
+ .pair label{display:flex;align-items:center;gap:8px}
+ .pair label select{flex:1}
+ .sortbar{grid-template-columns:auto 1fr 1fr}
+ .sortbar label:last-of-type{grid-column:2}
+ .sortbar #sortReset{grid-column:3}
+ dialog{padding:14px}
+ .dialog-close{float:none;display:block;margin:0 0 10px auto}
+}

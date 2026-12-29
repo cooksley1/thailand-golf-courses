@@ -1,8 +1,9 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Thailand Golf Courses, from Phra Khanong</title><meta name="description" content="Searchable Thailand golf database: playable courses, total cost, difficulty, senior expat deals, caddies, live price checks and rounds. Works offline.">
 <meta name="theme-color" content="#0b3d2e"><meta property="og:title" content="Thailand Golf Courses, from Phra Khanong"><meta property="og:description" content="Playable Thailand courses sorted by best value nearby, balancing solo total cost and travel time. Works offline."><meta property="og:type" content="website"><meta property="og:image" content="/icon-512.png"><meta name="twitter:card" content="summary"><link rel="manifest" href="/manifest.webmanifest"><link rel="icon" href="/icon-192.png"><link rel="apple-touch-icon" href="/icon-192.png">
+<script>try{var t=localStorage.getItem('golf-theme');document.documentElement.dataset.theme=t||(matchMedia('(prefers-color-scheme: light)').matches?'light':'dark')}catch(e){document.documentElement.dataset.theme='dark'}</script>
 <link rel="stylesheet" href="/styles.css"></head><body>
-<header><h1>Thailand golf</h1><p id="sub">Loading courses…</p>
+<header><div class="hrow"><div><h1>Thailand golf</h1><p id="sub">Loading courses…</p></div><button id="themeBtn" type="button" aria-pressed="false" aria-label="Dark mode">Dark mode</button></div>
 <input id="q" type="search" placeholder="Search course or province" aria-label="Search">
 <div class="quick" aria-label="Quick filters"><button data-q="maxcost" data-v="2000">Under ฿2,000</button><button data-q="maxtravel" data-v="60">Within 60 min</button><button data-q="foreignerOnly">Foreigners confirmed</button><button data-q="seniorOnly">Senior deal</button><button data-q="walkOnly">Walkable</button><button data-q="favOnly">★ Saved</button></div>
 <div class="bar"><label>Show first <select id="preset"><option value="value,cost,km" selected>Best value nearby</option><option value="cost,km,time">Cheapest</option><option value="time,cost,">Closest</option><option value="easiest,cost,time">Easiest to play</option><option value="rating,cost,time">Best rated</option><option value="" hidden>Custom</option></select></label><button id="moreBtn" aria-expanded="false">Filters</button></div>
@@ -44,8 +45,8 @@
 <footer><p><span id="net" class="pill">Online</span> <button id="install">Install / offline help</button></p><p id="syncStatus"></p><p>Free site on Cloudflare Pages + Functions + D1. Course data is cached on your phone for offline use; posts, rounds and checks sync when you are back online. Prices checked 23 Dec 2026 unless a later live check is shown. Always confirm senior/expat eligibility and total before booking. No booking or payment happens here.</p></footer>
 <div id="cmpbar" hidden><span></span><button id="cmpGo">Compare</button><button id="cmpX">Clear</button></div>
 <dialog id="detail"></dialog>
-<dialog id="installHelp"><button onclick="document.querySelector('#installHelp').close()" style="float:right">Close ✕</button>
-<h2>Install and use offline</h2><p id="installStatus" class="note">Checking offline cache…</p><p><button id="installNow" hidden>Install now</button></p>
+<dialog id="installHelp"><button class="dialog-close" onclick="document.querySelector('#installHelp').close()">Close ✕</button>
+<h2 class="dialog-title">Install and use offline</h2><p id="installStatus" class="note">Checking offline cache…</p><p><button id="installNow" hidden>Install now</button></p>
 <h3>Android (Chrome, Pixel)</h3><ol><li>Tap <b>Install / offline</b> at the top. If Chrome offers Install, accept it.</li>
 <li>If no install prompt appears: Chrome menu ⋮ → <b>Install app</b> or <b>Add to Home screen</b>.</li>
 <li>Open the installed app once while online so all 278 courses cache.</li>
