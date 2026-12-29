@@ -91,8 +91,8 @@ Tokens in `public/styles.css`:
 
 ## Offline
 
-- Service worker cache `thai-golf-v10`, image cache `thai-golf-v10-img`. Bump the version on every deploy that changes shell or data.
-- Install precaches `/`, `/index.html`, `/styles.css`, `/app.js`, `/manifest.webmanifest`, `/icon.svg`, `/data/index.json`, then every course chunk.
+- Service worker cache `thai-golf-v13`, image cache `thai-golf-v13-img`. Bump the version on every deploy that changes shell or data.
+- Install precaches `/`, `/index.html`, `/styles.css`, `/app.js`, `/legal.html`, `/manifest.webmanifest`, `/icon.svg`, `/data/index.json`, then every course chunk.
 - App shell is network-first with cache fallback, so fixes land at once. Course data is cache-first, refreshed in background. Photos are cache-first after first view. API requests are never cached by the service worker.
 - Offline: search, filters, sort, cards, detail and map work from cache. Posts, rounds, joins, price checks and research queue and sync through `/api/sync` on reconnect. Header pill and footer show online or offline and queued count.
 
@@ -103,3 +103,9 @@ Tokens in `public/styles.css`:
 - Before deploying: `node --check public/app.js`, bump service worker version if shell or data changed, confirm no secrets in the repo, confirm sort default is Best value nearby (value, cost, distance), golfers default solo, and no external caddie links except GolfLand.
 - After deploying: verify the production URL returns the new title, then step through at 412px: cards, sort change, golfers change, map pins and cluster zoom, detail with GolfLand link, Caddies tab, install panel, offline reload. Report photo and hole-map coverage honestly; do not claim complete coverage.
 - GitHub: public repository `cooksley1/thailand-golf-courses`. Source of truth for code, data and this specification. PNG icons are binary and may be absent from a text snapshot push; `public/icon.svg` is the text icon source, regenerate PNGs from it if missing.
+
+## Operator, privacy and terms
+
+- Operator: The Slow Travel Planner, ABN 83 769 682 696. Contact, corrections, post removal and photo removal: admin@theslowtravelplanner.com.
+- `public/legal.html` is the privacy and terms page, linked from the footer and the round form. It states storage on device and server, retention as coded (rounds stop showing the day after the round date, rows kept until operator removal), posting rules and moderation, and that a photo credit is not a licence.
+- Public posting stays on and the 86 rights-reserved hotlinked photos stay in place until Glen decides otherwise. Do not delete or replace them, and do not switch posting off, without his decision.
