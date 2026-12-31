@@ -1,0 +1,51 @@
+# yaml-language-server: $schema=https://coderabbit.ai/integrations/schema.v2.json
+# Shared baseline for Glen's personal-account app repositories.
+# Credit saving: review the first push automatically, then pause.
+# Ask for another pass with: @coderabbitai review
+language: en-AU
+reviews:
+  profile: chill
+  request_changes_workflow: false
+  high_level_summary: true
+  poem: false
+  review_status: true
+  collapse_walkthrough: true
+  auto_review:
+    enabled: true
+    drafts: false
+    auto_incremental_review: true
+    auto_pause_after_reviewed_commits: 1
+  path_filters:
+    - "!**/node_modules/**"
+    - "!**/dist/**"
+    - "!**/build/**"
+    - "!**/*.lock"
+    - "!**/package-lock.json"
+    - "!**/bun.lockb"
+    - "!**/*.min.js"
+    - "!**/*.min.css"
+    - "!**/__snapshots__/**"
+  path_instructions:
+    - path: "**/*"
+      instructions: |
+        Review for correctness, security and data loss first. Flag broken
+        authentication or authorisation, exposed secrets, unsafe input
+        handling, and any change that lets one user read or alter another
+        user's data. Flag weakened tests, skipped checks, or changes to
+        pre-push gates and CI that would let broken code ship. User-facing
+        copy must use plain Australian English with no em dashes. Flag UI
+        changes likely to break at about 412px phone width, sideways
+        scrolling, text wrapping inside buttons, missing focus states, or
+        colour-only urgency. Do not suggest real payments, Stripe Link, or
+        entering real personal details in tests. Prefer small, concrete
+        fixes over style rewrites.
+    - path: "**/*.sql"
+      instructions: |
+        Check row-level security, migration safety, data loss, and whether
+        the change can be rolled back. Flag policies that widen access.
+    - path: ".github/workflows/**"
+      instructions: |
+        Check that mandatory test gates still run before deploy, secrets are
+        not exposed to untrusted code, and permissions stay least-privilege.
+chat:
+  auto_reply: true
